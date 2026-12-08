@@ -15969,6 +15969,27 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       push(d);
       push(d.toLowerCase());
       push(base.toLowerCase());
+      for (const c of casePermutations(d, 4)) push(c);
+    }
+    return out;
+  }
+  function casePermutations(s, limit) {
+    const at3 = [];
+    for (let i = 0; i < s.length; i++) {
+      if (s[i].toLowerCase() !== s[i].toUpperCase()) {
+        at3.push(i);
+        if (at3.length > limit) return [];
+      }
+    }
+    if (at3.length === 0) return [];
+    const out = [];
+    for (let mask = 0; mask < 1 << at3.length; mask++) {
+      const chars = s.split("");
+      for (let j = 0; j < at3.length; j++) {
+        const i = at3[j];
+        chars[i] = mask & 1 << j ? chars[i].toUpperCase() : chars[i].toLowerCase();
+      }
+      out.push(chars.join(""));
     }
     return out;
   }
