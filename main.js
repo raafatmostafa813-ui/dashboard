@@ -15867,7 +15867,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   var import_jsx_runtime28 = __toESM(require_jsx_runtime());
   var root = (0, import_client.createRoot)(document.getElementById("root"));
   var ITERATIONS = { 1: 6e5 };
-  var FONT = 'system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif';
+  var FONT = '"Noto Sans Arabic", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif';
   function Frame({ title, sub, children }) {
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(
       "div",
@@ -15953,42 +15953,104 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     }
     return JSON.parse(await inflateRaw2(new Uint8Array(plain)));
   }
+  function passwordVariants(raw) {
+    const out = [];
+    const push = (s) => {
+      if (s && out.indexOf(s) === -1) out.push(s);
+    };
+    const punct = (s) => s.replace(/[\u2018\u2019\u201A\u201B\u2032\u00B4\u0060]/g, "'").replace(/[\u201C\u201D\u201E\u201F\u2033]/g, '"').replace(/[\u2010\u2011\u2012\u2013\u2014\u2015\u2212]/g, "-").replace(/\u2026/g, "...").replace(/[\u00A0\u2000-\u200B\u202F\u205F\u3000]/g, " ");
+    const digits = (s) => s.replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 1632)).replace(/[\u06F0-\u06F9]/g, (d) => String(d.charCodeAt(0) - 1776));
+    const norm2 = raw.normalize("NFKC");
+    for (const base of [norm2, norm2.trim()]) {
+      const p = punct(base);
+      const d = digits(p);
+      push(base);
+      push(p);
+      push(d);
+      push(d.toLowerCase());
+      push(base.toLowerCase());
+    }
+    return out;
+  }
+  async function openWith(buf, raw) {
+    let last = null;
+    for (const pw of passwordVariants(raw)) {
+      try {
+        return await decryptAndParse(buf, pw);
+      } catch (e2) {
+        if (!(e2 instanceof WrongPassword)) throw e2;
+        last = e2;
+      }
+    }
+    throw last instanceof Error ? last : new WrongPassword();
+  }
   async function fetchCipher() {
     const res = await fetch(payloadURL(PAYLOAD_NAME), onFilesHost() ? { cache: "no-store" } : void 0);
     if (!res.ok) throw new Error("payload " + res.status);
     return await res.arrayBuffer();
   }
+  var REMEMBER_KEY = "pd_pw_v1";
   function Gate({ onData }) {
     const [password, setPassword] = (0, import_react31.useState)("");
+    const [show, setShow] = (0, import_react31.useState)(false);
+    const [remember, setRemember] = (0, import_react31.useState)(true);
     const [state, setState] = (0, import_react31.useState)("ask");
     const cipher = (0, import_react31.useRef)(null);
+    const remembered = (0, import_react31.useRef)(null);
     (0, import_react31.useEffect)(() => {
       const p = (async () => {
         let last = null;
-        for (let attempt = 1; attempt <= 3; attempt++) {
+        for (let attempt2 = 1; attempt2 <= 3; attempt2++) {
           try {
             return await fetchCipher();
           } catch (e2) {
             last = e2;
-            if (attempt < 3) await new Promise((r) => window.setTimeout(r, 1200 * attempt));
+            if (attempt2 < 3) await new Promise((r) => window.setTimeout(r, 1200 * attempt2));
           }
         }
         throw last;
       })();
       p.catch(() => void 0);
       cipher.current = p;
+      try {
+        const saved = window.localStorage.getItem(REMEMBER_KEY);
+        if (saved) {
+          remembered.current = saved;
+          setPassword(saved);
+          void p.then(() => attempt(saved, true)).catch(() => void 0);
+        }
+      } catch (e2) {
+      }
     }, []);
-    async function submit(e2) {
-      if (e2 && e2.preventDefault) e2.preventDefault();
-      if (state === "working" || !password) return;
+    async function attempt(pw, fromStore = false) {
+      if (!pw) return;
       setState("working");
       try {
         const buf = await cipher.current;
-        const data2 = await decryptAndParse(buf, password);
+        const data2 = await openWith(buf, pw);
+        if (remember) {
+          try {
+            window.localStorage.setItem(REMEMBER_KEY, pw);
+          } catch (e2) {
+          }
+        }
         onData(data2);
       } catch (err) {
+        if (fromStore) {
+          try {
+            window.localStorage.removeItem(REMEMBER_KEY);
+          } catch (e2) {
+          }
+          remembered.current = null;
+          setPassword("");
+        }
         setState(err instanceof WrongPassword ? "wrong" : "stalled");
       }
+    }
+    function submit(e2) {
+      if (e2 && e2.preventDefault) e2.preventDefault();
+      if (state === "working" || !password) return;
+      void attempt(password);
     }
     if (state === "stalled") {
       window.setTimeout(() => window.location.reload(), 6e3);
@@ -16011,14 +16073,19 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
               /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
                 "input",
                 {
-                  type: "password",
+                  type: show ? "text" : "password",
                   value: password,
                   onChange: (e2) => setPassword(e2.target.value),
                   onKeyDown: (e2) => {
                     if (e2.key === "Enter") void submit();
                   },
                   autoFocus: true,
-                  autoComplete: "current-password",
+                  autoComplete: "off",
+                  autoCapitalize: "none",
+                  autoCorrect: "off",
+                  spellCheck: false,
+                  inputMode: "text",
+                  dir: "ltr",
                   "aria-label": "\u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631",
                   style: {
                     fontFamily: FONT,
@@ -16027,8 +16094,26 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
                     border: "1px solid #d5d5d5",
                     borderRadius: 8,
                     minWidth: 220,
-                    textAlign: "right"
+                    textAlign: "left"
                   }
+                }
+              ),
+              /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+                "button",
+                {
+                  type: "button",
+                  onClick: () => setShow((v) => !v),
+                  style: {
+                    fontFamily: FONT,
+                    fontSize: 13,
+                    padding: "8px 10px",
+                    border: "1px solid #dcdcdc",
+                    borderRadius: 8,
+                    background: "#fff",
+                    color: "#666",
+                    cursor: "pointer"
+                  },
+                  children: show ? "\u0625\u062E\u0641\u0627\u0621" : "\u0625\u0638\u0647\u0627\u0631"
                 }
               ),
               /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
@@ -16046,6 +16131,33 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
                     cursor: "pointer"
                   },
                   children: "\u0627\u0641\u062A\u062D"
+                }
+              ),
+              /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(
+                "label",
+                {
+                  style: {
+                    display: "flex",
+                    alignItems: "center",
+                    gap: 6,
+                    fontSize: 12,
+                    color: "#7a7a7a",
+                    cursor: "pointer",
+                    width: "100%",
+                    justifyContent: "center"
+                  },
+                  children: [
+                    /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+                      "input",
+                      {
+                        type: "checkbox",
+                        checked: remember,
+                        onChange: (e2) => setRemember(e2.target.checked),
+                        style: { margin: 0 }
+                      }
+                    ),
+                    "\u0627\u0641\u062A\u0643\u0631\u0646\u064A \u0639\u0644\u0649 \u0627\u0644\u062C\u0647\u0627\u0632 \u062F\u0647"
+                  ]
                 }
               )
             ]
