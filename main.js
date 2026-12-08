@@ -12814,7 +12814,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "\u0627\u0644\u062E\u0635\u0645": "Discount",
         "\u0627\u0644\u062E\u0644\u0627\u0635\u0629 \u0627\u0644\u062A\u0646\u0641\u064A\u0630\u064A\u0629": "Executive summary",
         "\u0627\u0644\u0633\u0628\u0628": "Reason",
-        "\u0627\u0644\u0633\u0639\u0631": "price",
+        "\u0627\u0644\u0633\u0639\u0631": "Price",
         "\u0627\u0644\u0633\u0639\u0631 \u0627\u0644\u0623\u0633\u0627\u0633\u064A": "Regular price",
         "\u0627\u0644\u0633\u0639\u0631 \u0627\u0644\u0623\u0633\u0627\u0633\u064A ": "base price ",
         "\u0627\u0644\u0633\u0644\u0627\u0633\u0644": "chains",
@@ -12842,8 +12842,10 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "\u0627\u0644\u0641\u0631\u0642 \u0645\u0639 \u0643\u0644 \u0633\u0644\u0633\u0644\u0629 \u0644\u0648\u062D\u062F\u0647\u0627: ": "Gap with each chain on its own: ",
         "\u0627\u0644\u0641\u0631\u0642 \u066A": "Gap %",
         "\u0627\u0644\u0641\u0631\u0642 \u066A \u0639\u0646 \u0623\u0631\u062E\u0635 \u0633\u0644\u0633\u0644\u0629 (\u0633\u0627\u0644\u0628 = \u0625\u062D\u0646\u0627 \u0623\u063A\u0644\u0649)": "Gap % vs the cheapest chain (negative = we are dearer)",
-        "\u0627\u0644\u0642\u0633\u0645": "section",
+        "\u0627\u0644\u0642\u0633\u0645": "Category",
         "\u0627\u0644\u0642\u0633\u0645 \u0627\u0644\u0631\u0626\u064A\u0633\u064A": "main section",
+        "\u0627\u0644\u0642\u0648\u0627\u0633": "Al-Kawas",
+        "\u0627\u0644\u0642\u0648\u0627\u0633 \u0628\u064A\u0628\u064A\u0639 \u0639\u0644\u0627\u0645\u062A\u0647 \u0647\u0648: \u0628\u0647\u0627\u0631\u0627\u062A \u0648\u0623\u0639\u0634\u0627\u0628 \u0627\u0644\u0642\u0648\u0627\u0633\u060C \u0628\u0646 \u0627\u0644\u0642\u0648\u0627\u0633\u060C \u0623\u0631\u0632 \u0627\u0644\u0642\u0648\u0627\u0633\u060C \u0637\u062D\u064A\u0646\u0629 \u0648\u0632\u064A\u062A\u0648\u0646\u060C \u0648\u0628\u0627\u0642\u0627\u062A. \u0639\u0646\u062F\u0647\u0645 {0} \u0635\u0646\u0641 \u0639\u0644\u0649 \u0645\u0648\u0642\u0639\u0647\u0645 \u0628\u0633\u0639\u0631 \u062F\u0644\u0648\u0642\u062A\u064A (\u0622\u062E\u0631 \u0642\u0631\u0627\u0621\u0629 {1}). \u0645\u0641\u064A\u0634 \u0648\u0644\u0627 \u0635\u0646\u0641 \u0645\u0646\u0647\u0645 \u0644\u064A\u0647 \u0646\u0641\u0633 \u0627\u0644\u0627\u0633\u0645 \u0648\u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u0648\u0627\u0644\u062D\u062C\u0645 \u0639\u0646\u062F \u0633\u0639\u0648\u062F\u064A \u0623\u0648 \u0627\u0644\u0645\u062D\u0644\u0627\u0648\u0649\u060C \u0641\u0645\u0641\u064A\u0634 \u0639\u0645\u0648\u062F \u0645\u0642\u0627\u0631\u0646\u0629 \u0647\u0646\u0627\u060C \u0648\u0645\u0634 \u0647\u0646\u062E\u062A\u0631\u0639 \u0648\u0627\u062D\u062F.": "Al-Kawas sells its own brand: Al-Kawas spices and herbs, Al-Kawas coffee, Al-Kawas rice, tahini and olives, and bundles. Their site prices {0} items today (last read {1}). None of them shares a name, a brand and a pack size with Seoudi or \u0627\u0644\u0645\u062D\u0644\u0627\u0648\u0649, so there is no comparison column here and we will not invent one.",
         "\u0627\u0644\u0643\u0644": "all",
         "\u0627\u0644\u0643\u0648\u062F": "code",
         "\u0627\u0644\u0644\u064A \u0625\u062D\u0646\u0627 \u0623\u063A\u0644\u0649 \u0645\u0646\u0647\u0645 \u0628\u0633 ({0})": "Only the ones we are dearer than ({0})",
@@ -12857,6 +12859,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "\u0627\u0644\u0645\u062D\u0644\u0627\u0648\u0649 \u0623\u0631\u062E\u0635 \u0628\u0640 {0}": "El Mahalawy cheaper by {0}",
         "\u0627\u0644\u0645\u0635\u0627\u062F\u0631: \u0634\u064A\u062A \u0623\u0635\u0646\u0627\u0641 \u0633\u0639\u0648\u062F\u064A ({0} \u0635\u0646\u0641 \u0628\u0628\u0627\u0631\u0643\u0648\u062F) \u0648\u0634\u064A\u062A \u0627\u0644\u0623\u0644\u064A\u0627\u0633\u060C \u0648\u0645\u0648\u0642\u0639 \u0633\u0639\u0648\u062F\u064A \u0627\u0644\u0631\u0633\u0645\u064A\u060C \u0648\u0645\u0648\u0627\u0642\u0639 \u0633\u0628\u064A\u0646\u0633 \u0648\u0643\u0627\u0631\u0641\u0648\u0631 \u0648\u0647\u0627\u064A\u0628\u0631 \u0648\u0627\u0646 \u0648\u062C\u0648\u0631\u0645\u064A\u0647 \u0648\u0646\u062C\u0645\u0629 \u0647\u0644\u064A\u0648\u0628\u0648\u0644\u064A\u0633 \u0648\u0645\u062D\u0645\u0648\u062F \u0627\u0644\u0641\u0627\u0631.": "Sources: the Seoudi items sheet ({0} items with a barcode) and the alias sheet, Seoudi's own site, and the Spinneys, Carrefour, Hyper One, Gourmet, Negmet Heliopolis and Mahmoud El Far sites.",
         "\u0627\u0644\u0645\u0635\u0627\u062F\u0631: \u0634\u064A\u062A \u0623\u0635\u0646\u0627\u0641 \u0633\u0639\u0648\u062F\u064A ({0} \u0635\u0646\u0641 \u0628\u0628\u0627\u0631\u0643\u0648\u062F) \u0648\u0634\u064A\u062A \u0627\u0644\u0623\u0644\u064A\u0627\u0633\u060C \u0648\u0645\u0648\u0642\u0639 \u0633\u0639\u0648\u062F\u064A \u0627\u0644\u0631\u0633\u0645\u064A\u060C \u0648\u0645\u0648\u0627\u0642\u0639 \u0633\u0628\u064A\u0646\u0633 \u0648\u0643\u0627\u0631\u0641\u0648\u0631 \u0648\u0647\u0627\u064A\u0628\u0631 \u0648\u0627\u0646 \u0648\u062C\u0648\u0631\u0645\u064A\u0647 \u0648\u0646\u062C\u0645\u0629 \u0647\u0644\u064A\u0648\u0628\u0648\u0644\u064A\u0633. \u0627\u0644\u0635\u0641\u062D\u0629 \u0628\u062A\u062A\u062D\u062F\u062B \u0644\u0648\u062D\u062F\u0647\u0627 {1}\u060C \u0648\u0622\u062E\u0631 \u062A\u062D\u062F\u064A\u062B {2}.": "Sources: the Seoudi items sheet ({0} items with a barcode) and the alias sheet, Seoudi's own site, and the Spinneys, Carrefour, Hyper One, Gourmet and Negmet Heliopolis sites. The page updates itself {1}; last updated {2}.",
+        "\u0627\u0644\u0645\u0635\u062F\u0631": "Source",
         "\u0627\u0644\u0645\u0637\u0627\u0628\u0642\u0629 \u0628\u0627\u0644\u0648\u0635\u0641 \u0644\u0644\u0623\u0643\u0648\u0627\u062F \u0627\u0644\u062F\u0627\u062E\u0644\u064A\u0629 \u0645\u062D\u062F\u0648\u062F\u0629: \u0627\u0644\u0633\u0644\u0627\u0633\u0644 \u0628\u062A\u0646\u0634\u0631 \u0623\u0633\u0645\u0627\u0621 \u0645\u0646\u062A\u062C\u0627\u062A\u0647\u0627 \u0628\u0627\u0644\u0625\u0646\u062C\u0644\u064A\u0632\u064A\u060C \u0641\u0627\u0644\u0623\u0635\u0646\u0627\u0641 \u0627\u0644\u0637\u0627\u0632\u062C\u0629 \u0648\u0627\u0644\u0645\u0648\u0627\u0632\u064A\u0646 \u0642\u0644\u064A\u0644 \u0627\u0644\u0644\u064A \u0628\u064A\u062A\u0637\u0627\u0628\u0642 \u0645\u0646\u0647\u0627.": "Description matching for internal codes is limited: the chains publish their product names in English, so few fresh and weighed items match.",
         "\u0627\u0644\u0645\u0642\u0627\u0631\u0646\u0629": "Comparison",
         "\u0627\u0644\u0645\u0642\u0627\u0631\u0646\u0629 \u0639\u064A\u0646\u0629: {0}\u066A \u0645\u0646 \u0623\u0635\u0646\u0627\u0641 \u0627\u0644\u0634\u064A\u062A \u0628\u0633 \u0644\u0642\u064A\u0646\u0627 \u0644\u0647\u0627 \u0628\u0627\u0631\u0643\u0648\u062F \u0639\u0646\u062F \u0633\u0644\u0633\u0644\u0629. {1} \u0635\u0646\u0641 \u0627\u062A\u0642\u0627\u0631\u0646\u0648\u0627 \u0628\u0640\u0663 \u0633\u0644\u0627\u0633\u0644 \u0623\u0648 \u0623\u0643\u062A\u0631.": "The comparison is a sample: we found a chain barcode for only {0}% of the sheet's items. {1} items were compared across three chains or more.",
@@ -12877,6 +12880,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "\u0627\u0644\u0646\u0648\u0639": "type",
         "\u0627\u0644\u0648\u0635\u0641": "description",
         "\u0628\u0627\u0631\u0643\u0648\u062F": "barcode",
+        "\u0628\u0627\u0642\u0627\u062A \u0627\u0644\u0642\u0648\u0627\u0633 \u0627\u0644\u0644\u064A \u0639\u0644\u0649 \u0645\u0648\u0642\u0639\u0647\u0645 \u062F\u0644\u0648\u0642\u062A\u064A\u060C \u062C\u0646\u0628 \u0639\u0631\u0648\u0636 \u0633\u0639\u0648\u062F\u064A\u060C \u0648\u0643\u0644 \u0635\u0641 \u0645\u0643\u062A\u0648\u0628 \u0645\u0635\u062F\u0631\u0647.": "Al-Kawas's bundles as they stand on their site today, next to Seoudi's offers, with each row naming its source.",
         "\u0628\u0627\u0644\u0627\u0633\u0645": "by name",
         "\u0628\u0627\u0644\u062C\u0646\u064A\u0647": "in EGP",
         "\u0628\u0627\u0644\u0646\u0633\u0628\u0629": "relatively",
@@ -12913,6 +12917,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "\u062E\u0645\u0633 \u0623\u0631\u0642\u0627\u0645 \u0628\u062A\u0644\u062E\u0635 \u062D\u062C\u0645 \u0627\u0644\u0645\u0642\u0627\u0631\u0646\u0629: \u0643\u0627\u0645 \u0635\u0646\u0641 \u0641\u064A \u0627\u0644\u0634\u064A\u062A\u060C \u0643\u0627\u0645 \u0645\u0646\u0647\u0645 \u0627\u062A\u0642\u0627\u0631\u0646 \u0641\u0639\u0644\u0627\u064B\u060C \u0648\u0643\u0627\u0645 \u0625\u062D\u0646\u0627 \u0641\u064A\u0647\u0645 \u0627\u0644\u0623\u0631\u062E\u0635.": "Five numbers that sum up the size of the comparison: how many items the sheet holds, how many were actually compared, and how many of those we are cheapest on.",
         "\u062F\u0648\u0651\u0631 \u0628\u0627\u0644\u0643\u0648\u062F \u0623\u0648 \u0628\u0627\u0633\u0645 \u0627\u0644\u0635\u0646\u0641 \u0627\u0644\u0645\u0642\u0641\u0648\u0644\u2026": "Search by code or by the closed item's name\u2026",
         "\u062F\u0648\u0651\u0631 \u0639\u0644\u0649 \u0634\u0631\u0643\u0629\u2026": "Search a company\u2026",
+        "\u062F\u0648\u0651\u0631 \u0639\u0644\u0649 \u0635\u0646\u0641": "Search for an item",
         "\u062F\u0648\u0651\u0631 \u0639\u0644\u0649 \u0635\u0646\u0641 \u0623\u0648 \u0628\u0627\u0631\u0643\u0648\u062F": "Search an item or barcode",
         "\u062F\u0648\u0651\u0631 \u0639\u0644\u0649 \u0635\u0646\u0641 \u0623\u0648 \u0628\u0627\u0631\u0643\u0648\u062F \u0641\u064A \u0627\u0644\u0644\u064A \u0627\u062A\u063A\u064A\u0631\u2026": "Search an item or barcode among the changed ones\u2026",
         "\u062F\u0648\u0651\u0631 \u0639\u0644\u0649 \u0635\u0646\u0641 \u0623\u0648 \u0628\u0627\u0631\u0643\u0648\u062F\u2026": "Search an item or barcode\u2026",
@@ -12981,7 +12986,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "\u0639\u0631\u0636\u060C \u0645\u0646\u0647\u0645 {0} \u0639\u0631\u0636 \u0633\u0639\u0631\u0646\u0627 \u0641\u064A\u0647 \u0623\u0631\u062E\u0635 \u0645\u0646 \u0623\u0631\u062E\u0635 \u0633\u0644\u0633\u0644\u0629": "offers, of which {0} where our price is cheaper than the cheapest chain",
         "\u0639\u0631\u0648\u0636 \u0627\u0644\u0643\u0645\u064A\u0629": "Quantity offers",
         "\u0639\u0631\u0648\u0636 \u0627\u0644\u0645\u0646\u0627\u0641\u0633\u064A\u0646 \u2014 \u0623\u0633\u0628\u0648\u0639\u064A": "Competitor offers \u2014 weekly",
+        "\u0639\u0631\u0648\u0636 \u0633\u0639\u0648\u062F\u064A": "Seoudi's offers",
         "\u0639\u0631\u0648\u0636 \u0633\u0639\u0648\u062F\u064A \u0627\u0644\u0644\u064A \u0641\u064A \u0634\u064A\u062A \u0627\u0644\u0623\u0635\u0646\u0627\u0641\u060C \u0648\u0623\u0631\u062E\u0635 \u0633\u0639\u0631 \u0633\u0644\u0633\u0644\u0629 \u062C\u0646\u0628\u0647\u0627\u060C \u0648\u0647\u0644 \u0639\u0631\u0636\u0646\u0627 \u0623\u0631\u062E\u0635 \u0645\u0646\u0647\u0627 \u0648\u0644\u0627 \u0644\u0623. \u0628\u0646\u0639\u0631\u0636 \u0628\u0633 \u0627\u0644\u0639\u0631\u0648\u0636 \u0627\u0644\u0644\u064A \u0645\u062F\u0629 \u0639\u0631\u0636\u0647\u0627 \u0641\u064A \u0627\u0644\u0634\u064A\u062A \u0628\u062A\u063A\u0637\u064A \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629.": "Seoudi's offers from the items sheet, with the cheapest chain price beside each and whether our offer beats it. Only offers whose window in the sheet covers today are shown.",
+        "\u0639\u0631\u0648\u0636 \u0645\u0646\u0627\u0641\u0633\u064A\u0646": "Competitor offers",
         "\u0639\u0634\u0627\u0646 \u062A\u0637\u0645\u0646 \u0639\u0644\u0649 \u0627\u0644\u0623\u0631\u0642\u0627\u0645\u060C \u062F\u064A \u0627\u0644\u062D\u0643\u0627\u064A\u0629 \u0643\u0644\u0647\u0627 \u0641\u064A \u0623\u0631\u0628\u0639 \u062E\u0637\u0648\u0627\u062A:": "So you can trust the numbers, here is the whole story in four steps:",
         "\u063A\u064A\u0631 \u0645\u0637\u0627\u0628\u0642": "not matched",
         "\u0641\u0627\u0644\u0635\u0641\u062D\u0629 \u0628\u062A\u0639\u0631\u0636 \u0633\u0639\u0631 \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629 \u0645\u0642\u0627\u0628\u0644 \u0627\u0644\u0633\u0639\u0631 \u0627\u0644\u0623\u0633\u0627\u0633\u064A \u0648\u0633\u0639\u0631 \u0627\u0644\u0639\u0631\u0636\u060C \u0648\u0645\u0634 \u0628\u062A\u0642\u0648\u0644 \xAB\u0643\u0627\u0646 \u0628\u0643\u0627\u0645 \u0648\u0628\u0642\u0649 \u0628\u0643\u0627\u0645\xBB \u063A\u064A\u0631 \u0644\u0645\u0627 \u064A\u0628\u0642\u0649 \u0641\u064A\u0647 \u0646\u0642\u0637\u062A\u064A\u0646 \u0633\u0639\u0631 \u062D\u0642\u064A\u0642\u064A\u062A\u064A\u0646.": "So the page shows today's price against the base price and the offer price, and it only says \xABwas X, now Y\xBB once two real price points exist.",
@@ -12996,6 +13003,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "\u0642\u0627\u0631\u0646 \u0633\u0639\u0648\u062F\u064A \u0645\u0639": "compare Seoudi with",
         "\u0642\u0627\u0631\u0646 \u0635\u0646\u0641 \u0628\u0635\u0646\u0641": "Compare item by item",
         "\u0642\u0628\u0644": "before",
+        "\u0642\u0628\u0644 \u0627\u0644\u062E\u0635\u0645": "Before discount",
         "\u0642\u062A\u064A\u0644\u0648": "Katilo",
         "\u0642\u062A\u064A\u0644\u0648 \u0623\u0631\u062E\u0635 \u0628\u0640 {0}": "Katilo cheaper by {0}",
         "\u0642\u062A\u064A\u0644\u0648 \u0639\u0646\u062F\u0647\u0645 {0} \u0635\u0646\u0641 \u0639\u0644\u0649 \u0645\u0648\u0642\u0639\u0647\u0645 \u0628\u0623\u0633\u0639\u0627\u0631\u0647\u0645\u060C \u0648{1} \u0645\u0646\u0647\u0645 \u0644\u064A\u0647\u0645 \u0646\u0641\u0633 \u0627\u0644\u0646\u0648\u0639 \u0648\u0627\u0644\u062D\u062C\u0645 \u0639\u0646\u062F \u0627\u0644\u0645\u062D\u0644\u0627\u0648\u0649. \u0648\u0645\u0642\u0627\u0631\u0646\u0629 \u0633\u0639\u0648\u062F\u064A \u0645\u0639 \u0627\u0644\u0645\u062D\u0644\u0627\u0648\u0649 {2} \u0635\u0646\u0641 \u0628\u0646\u0641\u0633 \u0627\u0644\u0627\u0633\u0645 \u0648\u0627\u0644\u062D\u062C\u0645 \u0628\u0627\u0644\u0638\u0628\u0637.": "Katilo list {0} items on their own site with their prices, and {1} of them have the same type and pack size at El Mahalawy. Seoudi compares with El Mahalawy on {2} items with exactly the same name and size.",
@@ -13056,6 +13064,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "\u0645\u0641\u064A\u0634 \u0623\u0643\u0648\u0627\u062F \u0641\u064A \u0623\u0648\u0644 \u0639\u0645\u0648\u062F": "No codes in the first column",
         "\u0645\u0641\u064A\u0634 \u0628\u062F\u064A\u0644 \u0642\u0631\u064A\u0628": "no close alternative",
         "\u0645\u0641\u064A\u0634 \u0628\u062F\u064A\u0644 \u0642\u0631\u064A\u0628 \u0641\u064A \u0623\u064A \u0633\u0644\u0633\u0644\u0629": "No close alternative at any chain",
+        "\u0645\u0641\u064A\u0634 \u062E\u0635\u0645": "No discount",
         "\u0645\u0641\u064A\u0634 \u0633\u0639\u0631 \u0639\u0646\u062F \u0633\u0644\u0633\u0644\u0629 \u062A\u0627\u0646\u064A\u0629": "No price at any other chain",
         "\u0645\u0641\u064A\u0634 \u0634\u064A\u062A \u062C\u0648\u0647 \u0627\u0644\u0645\u0644\u0641": "no sheet inside the file",
         "\u0645\u0641\u064A\u0634 \u0635\u0641\u0648\u0641 \u0641\u064A\u0647\u0627 \u0628\u0627\u0631\u0643\u0648\u062F \u0648\u0633\u0639\u0631": "No rows with both a barcode and a price",
@@ -15444,6 +15453,30 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const rows = MANS.qty;
     return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(import_jsx_runtime27.Fragment, { children: [
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Lede, { children: trf("\u0645\u0648\u0642\u0639 \u0633\u0639\u0648\u062F\u064A \u0639\u0644\u064A\u0647 {0} \u0635\u0646\u0641 \u0633\u0639\u0631\u0647\u0645 \u062F\u0644\u0648\u0642\u062A\u064A \u0623\u0642\u0644 \u0645\u0646 \u0633\u0639\u0631\u0647\u0645 \u0627\u0644\u0623\u0633\u0627\u0633\u064A. \u0645\u0641\u064A\u0634 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639 \u0642\u0627\u064A\u0645\u0629 \u0645\u0646\u0641\u0635\u0644\u0629 \u0627\u0633\u0645\u0647\u0627 \u0639\u0631\u0648\u0636 \u0643\u0645\u064A\u0629\u060C \u0641\u0627\u0644\u0644\u064A \u0647\u0646\u0627 \u0647\u0648 \u0627\u0644\u0644\u064A \u0646\u0627\u0632\u0644 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639 \u0641\u0639\u0644\u0627\u064B\u061B \u0623\u0648\u0644 \u0645\u0627 \u0634\u064A\u062A \u0639\u0631\u0648\u0636 \u0627\u0644\u0643\u0645\u064A\u0629 \u064A\u064A\u062C\u064A\u060C \u0635\u0641\u0648\u0641\u0647 \u062A\u062A\u0636\u0627\u0641 \u0647\u0646\u0627 \u0648\u064A\u062A\u0643\u062A\u0628 \u062C\u0646\u0628 \u0643\u0644 \u0635\u0641 \u0645\u0635\u062F\u0631\u0647.", nf.format(rows.length)) }),
+      KAWAS.bundles.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(import_jsx_runtime27.Fragment, { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "pd3-explain-t", children: tr2("\u0639\u0631\u0648\u0636 \u0645\u0646\u0627\u0641\u0633\u064A\u0646") }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Lede, { children: tr2("\u0628\u0627\u0642\u0627\u062A \u0627\u0644\u0642\u0648\u0627\u0633 \u0627\u0644\u0644\u064A \u0639\u0644\u0649 \u0645\u0648\u0642\u0639\u0647\u0645 \u062F\u0644\u0648\u0642\u062A\u064A\u060C \u062C\u0646\u0628 \u0639\u0631\u0648\u0636 \u0633\u0639\u0648\u062F\u064A\u060C \u0648\u0643\u0644 \u0635\u0641 \u0645\u0643\u062A\u0648\u0628 \u0645\u0635\u062F\u0631\u0647.") }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "pd3-table", role: "table", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "pd3-tr pd3-th", role: "row", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: tr2("\u0627\u0644\u0635\u0646\u0641") }),
+            /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: tr2("\u0627\u0644\u0633\u0639\u0631") }),
+            /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: tr2("\u0642\u0628\u0644 \u0627\u0644\u062E\u0635\u0645") }),
+            /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: tr2("\u0627\u0644\u062E\u0635\u0645") }),
+            /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: tr2("\u0627\u0644\u0645\u0635\u062F\u0631") })
+          ] }),
+          KAWAS.bundles.map((b) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "pd3-tr", role: "row", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "pd3-chain", children: b.n }),
+            /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { dir: "ltr", children: b.price.toFixed(2) }) }),
+            /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { dir: "ltr", children: b.reg.toFixed(2) }) }),
+            /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("span", { className: "pd3-win", children: [
+              nw.format(b.reg ? (b.reg - b.price) / b.reg * 100 : 0),
+              pct()
+            ] }),
+            /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: tr2("\u0627\u0644\u0642\u0648\u0627\u0633") })
+          ] }, b.n))
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "pd3-explain-t", children: tr2("\u0639\u0631\u0648\u0636 \u0633\u0639\u0648\u062F\u064A") })
+      ] }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "pd3-table", role: "table", children: [
         /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "pd3-tr pd3-th", role: "row", children: [
           /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: tr2("\u0627\u0644\u0635\u0646\u0641") }),
@@ -15468,6 +15501,46 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
             pct()
           ] })
         ] }, r.bc))
+      ] }),
+      limit < rows.length && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("button", { type: "button", className: "pd3-tab", onClick: () => setLimit(limit + 120), children: tr2("\u0627\u0639\u0631\u0636 \u0623\u0643\u062A\u0631") })
+    ] });
+  }
+  function Kawas() {
+    const [q2, setQ] = (0, import_react30.useState)("");
+    const [limit, setLimit] = (0, import_react30.useState)(60);
+    const needle = norm(q2);
+    const rows = (0, import_react30.useMemo)(
+      () => KAWAS.items.filter((r) => !needle || norm(r.n).includes(needle)),
+      [needle]
+    );
+    return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(import_jsx_runtime27.Fragment, { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Lede, { children: trf(
+        "\u0627\u0644\u0642\u0648\u0627\u0633 \u0628\u064A\u0628\u064A\u0639 \u0639\u0644\u0627\u0645\u062A\u0647 \u0647\u0648: \u0628\u0647\u0627\u0631\u0627\u062A \u0648\u0623\u0639\u0634\u0627\u0628 \u0627\u0644\u0642\u0648\u0627\u0633\u060C \u0628\u0646 \u0627\u0644\u0642\u0648\u0627\u0633\u060C \u0623\u0631\u0632 \u0627\u0644\u0642\u0648\u0627\u0633\u060C \u0637\u062D\u064A\u0646\u0629 \u0648\u0632\u064A\u062A\u0648\u0646\u060C \u0648\u0628\u0627\u0642\u0627\u062A. \u0639\u0646\u062F\u0647\u0645 {0} \u0635\u0646\u0641 \u0639\u0644\u0649 \u0645\u0648\u0642\u0639\u0647\u0645 \u0628\u0633\u0639\u0631 \u062F\u0644\u0648\u0642\u062A\u064A (\u0622\u062E\u0631 \u0642\u0631\u0627\u0621\u0629 {1}). \u0645\u0641\u064A\u0634 \u0648\u0644\u0627 \u0635\u0646\u0641 \u0645\u0646\u0647\u0645 \u0644\u064A\u0647 \u0646\u0641\u0633 \u0627\u0644\u0627\u0633\u0645 \u0648\u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u0648\u0627\u0644\u062D\u062C\u0645 \u0639\u0646\u062F \u0633\u0639\u0648\u062F\u064A \u0623\u0648 \u0627\u0644\u0645\u062D\u0644\u0627\u0648\u0649\u060C \u0641\u0645\u0641\u064A\u0634 \u0639\u0645\u0648\u062F \u0645\u0642\u0627\u0631\u0646\u0629 \u0647\u0646\u0627\u060C \u0648\u0645\u0634 \u0647\u0646\u062E\u062A\u0631\u0639 \u0648\u0627\u062D\u062F.",
+        nf.format(KAWAS.items.length),
+        String(KAWAS.meta.asof || "")
+      ) }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "pd3-controls", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("input", { className: "pd3-input", value: q2, onChange: (e2) => setQ(e2.target.value), placeholder: tr2("\u062F\u0648\u0651\u0631 \u0639\u0644\u0649 \u0635\u0646\u0641") }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "pd3-label", children: trf("{0} \u0645\u0646 {1}", nf.format(Math.min(limit, rows.length)), nf.format(rows.length)) })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "pd3-table", role: "table", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "pd3-tr pd3-th", role: "row", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: tr2("\u0627\u0644\u0635\u0646\u0641") }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: tr2("\u0627\u0644\u0642\u0633\u0645") }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: tr2("\u0627\u0644\u0633\u0639\u0631") }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: tr2("\u0642\u0628\u0644 \u0627\u0644\u062E\u0635\u0645") }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: tr2("\u0627\u0644\u062E\u0635\u0645") })
+        ] }),
+        rows.slice(0, limit).map((r) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "pd3-tr", role: "row", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "pd3-chain", children: r.n }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: r.cat }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { dir: "ltr", children: r.price.toFixed(2) }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: r.off ? /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { dir: "ltr", children: r.reg.toFixed(2) }) : /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "pd3-gap", children: tr2("\u0645\u0641\u064A\u0634 \u062E\u0635\u0645") }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: r.off ? /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("span", { className: "pd3-win", children: [
+            nw.format((r.reg - r.price) / r.reg * 100),
+            pct()
+          ] }) : null })
+        ] }, r.n))
       ] }),
       limit < rows.length && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("button", { type: "button", className: "pd3-tab", onClick: () => setLimit(limit + 120), children: tr2("\u0627\u0639\u0631\u0636 \u0623\u0643\u062A\u0631") })
     ] });
@@ -15655,6 +15728,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         ] })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Section, { label: tr2("\u0641\u0631\u0639 \u0627\u0644\u0645\u0646\u0635\u0648\u0631\u0629"), children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Mansoura, {}) }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Section, { label: tr2("\u0627\u0644\u0642\u0648\u0627\u0633"), children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Kawas, {}) }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Section, { label: tr2("\u0639\u0631\u0648\u0636 \u0627\u0644\u0643\u0645\u064A\u0629"), children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(QtyOffers, {}) }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Section, { label: tr2("\u0645\u0637\u0627\u0628\u0642\u0627\u062A \u0643\u0648\u062F \u0627\u0644\u0623\u0644\u064A\u0627\u0633"), children: [
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Lede, { children: trf("{0} \u0635\u0646\u0641 \u0645\u0627\u0644\u0647\u0645\u0634 \u0633\u0639\u0631 \u0628\u0627\u0644\u0628\u0627\u0631\u0643\u0648\u062F \u0639\u0646\u062F \u0623\u064A \u0633\u0644\u0633\u0644\u0629\u060C \u0644\u0643\u0646 \u0634\u064A\u062A\u0643 \u0645\u0633\u062C\u0651\u0644 \u0644\u0647\u0645 \u0643\u0648\u062F \u0623\u0644\u064A\u0627\u0633\u060C \u0648\u0627\u0644\u0633\u0639\u0631 \u062F\u0647 \u062C\u0627\u064A \u0645\u0646 \u0627\u0644\u0643\u0648\u062F \u062F\u0647. \u0627\u0644\u0645\u062C\u0645\u0648\u0639\u0629 \u062F\u064A \u0644\u0648\u062D\u062F\u0647\u0627\u060C \u0648\u0628\u0631\u0651\u0647 \u0627\u0644\u0639\u062F\u0651 \u0627\u0644\u0623\u0633\u0627\u0633\u064A \u0648\u0628\u0631\u0651\u0647 \u0646\u0633\u0628\u0629 \xAB\u0633\u0639\u0648\u062F\u064A \u0623\u0631\u062E\u0635\xBB \u0627\u0644\u0644\u064A \u0641\u0648\u0642.", nf.format(ALIASSTATS.rows)) }),
@@ -15874,7 +15948,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Jo, { children: trf("\u0627\u0644\u0645\u0635\u0627\u062F\u0631: \u0634\u064A\u062A \u0623\u0635\u0646\u0627\u0641 \u0633\u0639\u0648\u062F\u064A ({0} \u0635\u0646\u0641 \u0628\u0628\u0627\u0631\u0643\u0648\u062F) \u0648\u0634\u064A\u062A \u0627\u0644\u0623\u0644\u064A\u0627\u0633\u060C \u0648\u0645\u0648\u0642\u0639 \u0633\u0639\u0648\u062F\u064A \u0627\u0644\u0631\u0633\u0645\u064A\u060C \u0648\u0645\u0648\u0627\u0642\u0639 \u0633\u0628\u064A\u0646\u0633 \u0648\u0643\u0627\u0631\u0641\u0648\u0631 \u0648\u0647\u0627\u064A\u0628\u0631 \u0648\u0627\u0646 \u0648\u062C\u0648\u0631\u0645\u064A\u0647 \u0648\u0646\u062C\u0645\u0629 \u0647\u0644\u064A\u0648\u0628\u0648\u0644\u064A\u0633 \u0648\u0645\u062D\u0645\u0648\u062F \u0627\u0644\u0641\u0627\u0631. \u0627\u0644\u0635\u0641\u062D\u0629 \u0628\u062A\u062A\u062D\u062F\u062B \u0644\u0648\u062D\u062F\u0647\u0627 {1}\u060C \u0648\u0622\u062E\u0631 \u062A\u062D\u062F\u064A\u062B {2}.", nf.format(STATS.sheet), schedVal("next"), STATS.updated) })
     ] });
   }
-  var import_react30, import_jsx_runtime27, DATA, STORES, KEYS, CI, SI, ASOF, BUILT, STALE_CHAINS, NAMES, CATS, PO, CLOSED, CLOSEDMETA, ALIASROWS, ALIASSTATS, UNCONFROWS, UNCONFSTATS, SHAHD, SHAHDROWS, TEMRY, TEMRYROWS, NOTCOMPARED, COF, DEFAULT_ITEMS, STATS, CM, CMGEN, SOCHG, LOG, CHAINS, CATSUM, BASKET, IDEAS, REVIEW, NEWS, OFFERS, OFMAP, HAS_OFFERS, WDEAL, LROWS, LMETA, MT_LABEL_RAW, MT_LABEL, MANS, norm, median, unesc, stripTags, colIndex, AR, toNum, cleanCode, FIELDS, STOPW, NAME_IDX, BASIS_RAW, basisLabel, CLOSEDGZ, CO;
+  var import_react30, import_jsx_runtime27, DATA, STORES, KEYS, CI, SI, ASOF, BUILT, STALE_CHAINS, NAMES, CATS, PO, CLOSED, CLOSEDMETA, ALIASROWS, ALIASSTATS, UNCONFROWS, UNCONFSTATS, SHAHD, SHAHDROWS, TEMRY, TEMRYROWS, NOTCOMPARED, COF, DEFAULT_ITEMS, STATS, CM, CMGEN, SOCHG, LOG, CHAINS, CATSUM, BASKET, IDEAS, REVIEW, NEWS, OFFERS, OFMAP, HAS_OFFERS, WDEAL, LROWS, LMETA, MT_LABEL_RAW, MT_LABEL, MANS, KAWAS, norm, median, unesc, stripTags, colIndex, AR, toNum, cleanCode, FIELDS, STOPW, NAME_IDX, BASIS_RAW, basisLabel, CLOSEDGZ, CO;
   var init_App = __esm({
     "src/App.tsx"() {
       import_react30 = __toESM(require_react());
@@ -15966,6 +16040,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       MT_LABEL_RAW = ["\u0648\u0635\u0641", "\u062A\u0642\u0631\u064A\u0628\u064A", "\u063A\u064A\u0631 \u0645\u0637\u0627\u0628\u0642", "\u062A\u0631\u062C\u0645\u0629"];
       MT_LABEL = MT_LABEL_RAW;
       MANS = DATA.mans || { meta: {}, katilo: [], cmp: [], qty: [], tiles: [] };
+      KAWAS = DATA.kawas || { meta: {}, items: [], bundles: [] };
       norm = (x2) => x2.toLowerCase().replace(/[أإآ]/g, tr2("\u0627")).replace(/ى/g, tr2("\u064A")).replace(/ة/g, tr2("\u0647")).replace(/\s+/g, " ").trim();
       median = (xs2) => {
         if (!xs2.length) return 0;
@@ -16012,7 +16087,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   init_kit();
 
   // src/payloadname.ts
-  var PAYLOAD_NAME = "p-30fc7e5ad7.zip";
+  var PAYLOAD_NAME = "p-66e80ce020.zip";
 
   // src/main.tsx
   var import_jsx_runtime28 = __toESM(require_jsx_runtime());
