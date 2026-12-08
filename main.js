@@ -15545,6 +15545,46 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       limit < rows.length && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("button", { type: "button", className: "pd3-tab", onClick: () => setLimit(limit + 120), children: tr2("\u0627\u0639\u0631\u0636 \u0623\u0643\u062A\u0631") })
     ] });
   }
+  function Kawas() {
+    const [q2, setQ] = (0, import_react30.useState)("");
+    const [limit, setLimit] = (0, import_react30.useState)(60);
+    const needle = norm(q2);
+    const rows = (0, import_react30.useMemo)(
+      () => KAWAS.items.filter((r) => !needle || norm(r.n).includes(needle)),
+      [needle]
+    );
+    return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(import_jsx_runtime27.Fragment, { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Lede, { children: trf(
+        "\u0627\u0644\u0642\u0648\u0627\u0633 \u0628\u064A\u0628\u064A\u0639 \u0639\u0644\u0627\u0645\u062A\u0647 \u0647\u0648: \u0628\u0647\u0627\u0631\u0627\u062A \u0648\u0623\u0639\u0634\u0627\u0628 \u0627\u0644\u0642\u0648\u0627\u0633\u060C \u0628\u0646 \u0627\u0644\u0642\u0648\u0627\u0633\u060C \u0623\u0631\u0632 \u0627\u0644\u0642\u0648\u0627\u0633\u060C \u0637\u062D\u064A\u0646\u0629 \u0648\u0632\u064A\u062A\u0648\u0646\u060C \u0648\u0628\u0627\u0642\u0627\u062A. \u0639\u0646\u062F\u0647\u0645 {0} \u0635\u0646\u0641 \u0639\u0644\u0649 \u0645\u0648\u0642\u0639\u0647\u0645 \u0628\u0633\u0639\u0631 \u062F\u0644\u0648\u0642\u062A\u064A (\u0622\u062E\u0631 \u0642\u0631\u0627\u0621\u0629 {1}). \u0645\u0641\u064A\u0634 \u0648\u0644\u0627 \u0635\u0646\u0641 \u0645\u0646\u0647\u0645 \u0644\u064A\u0647 \u0646\u0641\u0633 \u0627\u0644\u0627\u0633\u0645 \u0648\u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u0648\u0627\u0644\u062D\u062C\u0645 \u0639\u0646\u062F \u0633\u0639\u0648\u062F\u064A \u0623\u0648 \u0627\u0644\u0645\u062D\u0644\u0627\u0648\u0649\u060C \u0641\u0645\u0641\u064A\u0634 \u0639\u0645\u0648\u062F \u0645\u0642\u0627\u0631\u0646\u0629 \u0647\u0646\u0627\u060C \u0648\u0645\u0634 \u0647\u0646\u062E\u062A\u0631\u0639 \u0648\u0627\u062D\u062F.",
+        nf.format(KAWAS.items.length),
+        String(KAWAS.meta.asof || "")
+      ) }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "pd3-controls", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("input", { className: "pd3-input", value: q2, onChange: (e2) => setQ(e2.target.value), placeholder: tr2("\u062F\u0648\u0651\u0631 \u0639\u0644\u0649 \u0635\u0646\u0641") }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "pd3-label", children: trf("{0} \u0645\u0646 {1}", nf.format(Math.min(limit, rows.length)), nf.format(rows.length)) })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "pd3-table", role: "table", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "pd3-tr pd3-th", role: "row", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: tr2("\u0627\u0644\u0635\u0646\u0641") }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: tr2("\u0627\u0644\u0642\u0633\u0645") }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: tr2("\u0627\u0644\u0633\u0639\u0631") }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: tr2("\u0642\u0628\u0644 \u0627\u0644\u062E\u0635\u0645") }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: tr2("\u0627\u0644\u062E\u0635\u0645") })
+        ] }),
+        rows.slice(0, limit).map((r) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "pd3-tr", role: "row", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "pd3-chain", children: r.n }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: r.cat }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { dir: "ltr", children: r.price.toFixed(2) }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: r.off ? /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { dir: "ltr", children: r.reg.toFixed(2) }) : /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "pd3-gap", children: tr2("\u0645\u0641\u064A\u0634 \u062E\u0635\u0645") }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: r.off ? /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("span", { className: "pd3-win", children: [
+            nw.format(Math.round((r.reg - r.price) / r.reg * 100)),
+            pct()
+          ] }) : null })
+        ] }, r.n))
+      ] }),
+      limit < rows.length && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("button", { type: "button", className: "pd3-tab", onClick: () => setLimit(limit + 120), children: tr2("\u0627\u0639\u0631\u0636 \u0623\u0643\u062A\u0631") })
+    ] });
+  }
   function App() {
     const [lang, setLangState] = (0, import_react30.useState)(() => {
       try {
