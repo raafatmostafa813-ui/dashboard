@@ -12754,6 +12754,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "\u0625\u0646\u0633\u062A\u0627\u0634\u0628": "InstaShop",
         "\u0625\u064A\u0647 \u0627\u0644\u0644\u064A \u0641\u064A \u0627\u0644\u062C\u0632\u0621 \u062F\u0647 \u0628\u0627\u0644\u0638\u0628\u0637": "What exactly is in this part",
         "\u0627": "a",
+        "\u0627\u062A\u0642\u0631\u0623 {0} \u0645\u0646 {1} \u0635\u0646\u0641 \u0645\u0646 \u0643\u062A\u0627\u0644\u0648\u062C\u0647\u0645. ": "Read: {0} of {1} products in their catalogue. ",
         "\u0627\u062E\u0641\u0650 \u0623\u0635\u0646\u0627\u0641 \u0627\u0644\u0633\u0644\u0629": "hide basket items",
         "\u0627\u0631\u062C\u0639 \u0644\u0644\u0634\u064A\u062A \u0627\u0644\u0623\u0635\u0644\u064A": "back to the original sheet",
         "\u0627\u0631\u0641\u0639 \u0634\u064A\u062A \u0623\u0635\u0646\u0627\u0641\u0643 \u0648\u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0643\u0644\u0647\u0627 \u062A\u062A\u062D\u0633\u0628 \u0639\u0644\u0649 \u062C\u0647\u0627\u0632\u0643\u060C \u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0628\u064A\u0637\u0644\u0639 \u0645\u0646 \u0627\u0644\u0645\u062A\u0635\u0641\u062D. \u0627\u0644\u0623\u0639\u0645\u062F\u0629 \u0627\u0644\u0645\u0637\u0644\u0648\u0628\u0629 \u0645\u0643\u062A\u0648\u0628\u0629 \u062A\u062D\u062A.": "Upload your item sheet and every number is recalculated on your own machine. The file never leaves the browser. The columns it needs are listed below.",
@@ -13058,6 +13059,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "\u0645\u0634 \u0639\u0627\u0631\u0641 \u0623\u0642\u0631\u0627 \u0627\u0644\u0645\u0644\u0641 \u062F\u0647: {0}. \u0627\u062A\u0623\u0643\u062F \u0625\u0646\u0647 xlsx \u0623\u0648 CSV \u0648\u0641\u064A\u0647 \u0623\u0639\u0645\u062F\u0629 Item Lookup Code \u0648 Price.": "Could not read that file: {0}. Check that it is xlsx or CSV and carries Item Lookup Code and Price columns.",
         "\u0645\u0634 \u0645\u062A\u0627\u062D\u064A\u0646 \u0645\u0624\u0642\u062A\u064B\u0627": "temporarily unavailable",
         "\u0645\u0634 \u0645\u062A\u0642\u0627\u0631\u0646": "Not compared",
+        "\u0645\u0634 \u0645\u0646 \u062A\u062D\u062F\u064A\u062B \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629: \u0645\u062D\u0627\u0648\u0644\u0629 \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629 \u0631\u062C\u0651\u0639\u062A {0} \u0635\u0646\u0641 \u0628\u0633\u060C \u0641\u0627\u062A\u062D\u0641\u0638 \u0627\u0644\u0643\u062A\u0627\u0644\u0648\u062C \u0627\u0644\u0623\u0642\u062F\u0645.": "Not from today's refresh: today's attempt returned only {0} products, so the older catalogue was kept.",
         "\u0645\u0637\u0627\u0628\u0642\u0627\u062A \u0623\u0644\u064A\u0627\u0633 \u2014 \u0627\u0644\u0633\u0644\u0633\u0644\u0629 \u0645\u0634 \u0643\u0627\u062A\u0628\u0629 \u0627\u0644\u0639\u0644\u0627\u0645\u0629": "Alias-code matches, brand not stated by the chain",
         "\u0645\u0637\u0627\u0628\u0642\u0627\u062A \u0643\u0648\u062F \u0627\u0644\u0623\u0644\u064A\u0627\u0633": "Alias-code matches",
         "\u0645\u0637\u0627\u0628\u0642\u0629 {0}": "match: {0}",
@@ -15731,7 +15733,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           lang === "ar" ? "ar-EG" : "en-GB",
           { day: "numeric", month: "long", year: "numeric" }
         ).format(/* @__PURE__ */ new Date(ASOF[k3] + "T12:00:00"))
-      )).join("") }),
+      ) + (k3 === "carrefour" && CFCOV.total > 0 ? trf("\u0627\u062A\u0642\u0631\u0623 {0} \u0645\u0646 {1} \u0635\u0646\u0641 \u0645\u0646 \u0643\u062A\u0627\u0644\u0648\u062C\u0647\u0645. ", nf.format(CFCOV.read), nf.format(CFCOV.total)) : "")).join("") }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Section, { label: tr2("\u0627\u0644\u062E\u0644\u0627\u0635\u0629 \u0627\u0644\u062A\u0646\u0641\u064A\u0630\u064A\u0629"), children: [
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Lede, { children: tr2("\u0623\u0647\u0645 \u0663 \u062D\u0627\u062C\u0627\u062A \u0641\u064A \u0627\u0644\u0634\u064A\u062A: \u0641\u064A\u0646 \u0625\u062D\u0646\u0627 \u0623\u0631\u062E\u0635\u060C \u0641\u064A\u0646 \u0625\u062D\u0646\u0627 \u0623\u063A\u0644\u0649 \u0648\u0628\u0643\u0627\u0645\u060C \u0648\u0625\u064A\u0647 \u0627\u0644\u0644\u064A \u0646\u0639\u0645\u0644\u0647 \u0627\u0644\u0623\u0633\u0628\u0648\u0639 \u062F\u0647. \u062C\u0646\u0628 \u0643\u0644 \u0631\u0642\u0645 \u0645\u0643\u062A\u0648\u0628 \u0645\u062D\u0633\u0648\u0628 \u0639\u0644\u0649 \u0643\u0627\u0645 \u0635\u0646\u0641.") }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(ExecSummary, { view: { items: shown, st: st3, active: !!white || up.name != null, sheetCount: white ? shown.length : st3.sheet } })
@@ -15843,6 +15845,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           ": ",
           SHAHD.asof || "\u2014"
         ] }),
+        SHARETRY.n > 0 && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(qo, { children: trf("\u0645\u0634 \u0645\u0646 \u062A\u062D\u062F\u064A\u062B \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629: \u0645\u062D\u0627\u0648\u0644\u0629 \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629 \u0631\u062C\u0651\u0639\u062A {0} \u0635\u0646\u0641 \u0628\u0633\u060C \u0641\u0627\u062A\u062D\u0641\u0638 \u0627\u0644\u0643\u062A\u0627\u0644\u0648\u062C \u0627\u0644\u0623\u0642\u062F\u0645.", nf.format(SHARETRY.n)) }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "pd3-table", role: "table", children: [
           /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "pd3-tr pd3-th", role: "row", children: [
             /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: tr2("\u0627\u0644\u0635\u0646\u0641") }),
@@ -15989,7 +15992,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Jo, { children: trf("\u0627\u0644\u0645\u0635\u0627\u062F\u0631: \u0634\u064A\u062A \u0623\u0635\u0646\u0627\u0641 \u0633\u0639\u0648\u062F\u064A ({0} \u0635\u0646\u0641 \u0628\u0628\u0627\u0631\u0643\u0648\u062F) \u0648\u0634\u064A\u062A \u0627\u0644\u0623\u0644\u064A\u0627\u0633\u060C \u0648\u0645\u0648\u0642\u0639 \u0633\u0639\u0648\u062F\u064A \u0627\u0644\u0631\u0633\u0645\u064A\u060C \u0648\u0645\u0648\u0627\u0642\u0639 \u0633\u0628\u064A\u0646\u0633 \u0648\u0643\u0627\u0631\u0641\u0648\u0631 \u0648\u0647\u0627\u064A\u0628\u0631 \u0648\u0627\u0646 \u0648\u062C\u0648\u0631\u0645\u064A\u0647 \u0648\u0646\u062C\u0645\u0629 \u0647\u0644\u064A\u0648\u0628\u0648\u0644\u064A\u0633 \u0648\u0645\u062D\u0645\u0648\u062F \u0627\u0644\u0641\u0627\u0631. \u0627\u0644\u0635\u0641\u062D\u0629 \u0628\u062A\u062A\u062D\u062F\u062B \u0644\u0648\u062D\u062F\u0647\u0627 {1}\u060C \u0648\u0622\u062E\u0631 \u062A\u062D\u062F\u064A\u062B {2}.", nf.format(STATS.sheet), schedVal("next"), STATS.updated) })
     ] });
   }
-  var import_react30, import_jsx_runtime27, DATA, STORES, KEYS, CI, SI, ASOF, BUILT, STALE_CHAINS, NAMES, CATS, PO, CLOSED, CLOSEDMETA, ALIASROWS, ALIASSTATS, UNCONFROWS, UNCONFSTATS, SHAHD, SHAHDROWS, TEMRY, TEMRYROWS, NOTCOMPARED, COF, DEFAULT_ITEMS, STATS, CM, CMGEN, SOCHG, LOG, CHAINS, CATSUM, BASKET, IDEAS, REVIEW, NEWS, OFFERS, OFMAP, HAS_OFFERS, WDEAL, LROWS, LMETA, MT_LABEL_RAW, MT_LABEL, MANS, KAWAS, OFFSEC, norm, median, unesc, stripTags, colIndex, AR, toNum, cleanCode, FIELDS, STOPW, NAME_IDX, BASIS_RAW, basisLabel, CLOSEDGZ, CO;
+  var import_react30, import_jsx_runtime27, DATA, STORES, KEYS, CI, SI, ASOF, BUILT, STALE_CHAINS, CFCOV, SHARETRY, NAMES, CATS, PO, CLOSED, CLOSEDMETA, ALIASROWS, ALIASSTATS, UNCONFROWS, UNCONFSTATS, SHAHD, SHAHDROWS, TEMRY, TEMRYROWS, NOTCOMPARED, COF, DEFAULT_ITEMS, STATS, CM, CMGEN, SOCHG, LOG, CHAINS, CATSUM, BASKET, IDEAS, REVIEW, NEWS, OFFERS, OFMAP, HAS_OFFERS, WDEAL, LROWS, LMETA, MT_LABEL_RAW, MT_LABEL, MANS, KAWAS, OFFSEC, norm, median, unesc, stripTags, colIndex, AR, toNum, cleanCode, FIELDS, STOPW, NAME_IDX, BASIS_RAW, basisLabel, CLOSEDGZ, CO;
   var init_App = __esm({
     "src/App.tsx"() {
       import_react30 = __toESM(require_react());
@@ -16027,6 +16030,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ASOF = DATA.asof || {};
       BUILT = String(DATA.built || "");
       STALE_CHAINS = KEYS.filter((k3) => ASOF[k3] && BUILT && ASOF[k3] < BUILT);
+      CFCOV = DATA.cfcov || { read: 0, total: 0 };
+      SHARETRY = DATA.shahd_retry || { n: 0 };
       NAMES = DATA.names.split("\n");
       CATS = DATA.cats;
       PO = DATA.po || {};
@@ -16129,7 +16134,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   init_kit();
 
   // src/payloadname.ts
-  var PAYLOAD_NAME = "p-a30724e519.zip";
+  var PAYLOAD_NAME = "p-1d29a9a108.zip";
 
   // src/main.tsx
   var import_jsx_runtime28 = __toESM(require_jsx_runtime());
