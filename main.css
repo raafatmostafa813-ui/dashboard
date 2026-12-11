@@ -5766,6 +5766,16 @@ button.pd3-chip.pd3-on {
   font-weight: 700;
   line-height: 1.5;
 }
+.pd3-secdate {
+  font-size: .82rem;
+  font-weight: 500;
+  opacity: .6;
+  margin-inline-start: .45rem;
+  direction: ltr;
+  unicode-bidi: embed;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
 .pd3-secbody {
   padding-top: .5rem;
 }
