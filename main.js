@@ -12720,8 +12720,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "\u0623\u0633\u0639\u0627\u0631 \u0627\u0644\u0633\u0644\u0627\u0633\u0644 \u0643\u0644\u0647\u0627 \u0623\u0648\u0646\u0644\u0627\u064A\u0646 \u0645\u0646 \u0645\u0648\u0627\u0642\u0639\u0647\u0627 \u0627\u0644\u0631\u0633\u0645\u064A\u0629\u060C \u0648\u0645\u0641\u064A\u0634 \u0641\u064A\u0647\u0627 \u0633\u0639\u0631 \u0641\u0631\u0639\u061B \u0648\u0633\u0639\u0631 \u0627\u0644\u0631\u0641 \u062C\u0648\u0647 \u0627\u0644\u0641\u0631\u0639 \u0645\u0645\u0643\u0646 \u064A\u062E\u062A\u0644\u0641\u060C \u0648\u0625\u062D\u0646\u0627 \u0645\u0634 \u0628\u0646\u0642\u064A\u0633 \u0623\u0633\u0639\u0627\u0631 \u0627\u0644\u0631\u0641\u0648\u0641. \u0648\u0627\u0644\u062E\u0636\u0627\u0631 \u0648\u0627\u0644\u0644\u062D\u0648\u0645 \u0648\u0627\u0644\u0637\u0627\u0632\u062C \u0645\u0634 \u0623\u0648\u0646\u0644\u0627\u064A\u0646 \u0641\u0645\u0634 \u062F\u0627\u062E\u0644\u064A\u0646 \u0627\u0644\u0645\u0642\u0627\u0631\u0646\u0629.": "Every chain price here is an online price from that chain's own site; there is no branch price in it, and the shelf price inside a branch can differ. We do not measure shelf prices. Fruit, vegetables, meat and anything fresh are not sold online, so they are not in the comparison.",
         "\u0623\u0633\u0639\u0627\u0631 \u0627\u0644\u0645\u062C\u0645\u0648\u0639\u0629 \u062F\u064A \u0628\u062A\u0627\u0631\u064A\u062E": "These group prices are dated",
         "\u0623\u0633\u0639\u0627\u0631 \u0643\u0627\u0631\u0641\u0648\u0631 \u0644\u0644\u0623\u0642\u0633\u0627\u0645 \u062F\u064A: {0}. \u0627\u062A\u0642\u0631\u0623 {1} \u0635\u0646\u0641 \u0645\u0646 \u0623\u0635\u0644 {2}. ": "Carrefour prices cover these sections: {0}. Read {1} of {2} products. ",
-        "\u0623\u0633\u0639\u0627\u0631 \u0643\u0627\u0631\u0641\u0648\u0631 \u0645\u063A\u0637\u064A\u0629 \u0627\u0644\u0623\u0642\u0633\u0627\u0645 \u062F\u064A \u0628\u0633. \u0627\u062A\u0642\u0631\u0623 {0} \u0635\u0641\u062D\u0629 \u0645\u0646 \u0623\u0635\u0644 {1} \u0635\u0646\u0641 \u0641\u064A \u0627\u0644\u0643\u062A\u0627\u0644\u0648\u062C \u0628\u062A\u0627\u0639\u0647\u0645 ({4}\u066A)\u060C \u0645\u0646\u0647\u0627 {2} \u0628\u0633\u0639\u0631\u060C \u0648{3} \u0645\u0646\u0647\u0645 \u0635\u0646\u0641 \u0645\u0646 \u0623\u0635\u0646\u0627\u0641\u0643. {5} \u0635\u0641\u062D\u0629 \u0645\u0627\u062A\u0642\u0631\u0623\u062A\u0634 \u0648\u0645\u0634 \u062F\u0627\u062E\u0644\u0629 \u0641\u064A \u0627\u0644\u0639\u0645\u0648\u062F.": "Carrefour prices cover these sections only. {0} of {1} catalogue pages were read ({4}%), {2} of them with a price, and {3} of them are your own items. {5} pages were not read and are not in the column.",
         "\u0623\u0633\u0639\u0627\u0631 \u0643\u0627\u0631\u0641\u0648\u0631 \u0645\u063A\u0637\u064A\u0629 \u0627\u0644\u0623\u0642\u0633\u0627\u0645 \u062F\u064A \u0628\u0633. \u0627\u062A\u0642\u0631\u0623 {0} \u0635\u0641\u062D\u0629 \u0645\u0646 \u0623\u0635\u0644 {1} \u0635\u0646\u0641 \u0641\u064A \u0627\u0644\u0643\u062A\u0627\u0644\u0648\u062C \u0628\u062A\u0627\u0639\u0647\u0645\u060C \u0645\u0646\u0647\u0627 {2} \u0628\u0633\u0639\u0631\u060C \u0648{3} \u0645\u0646\u0647\u0645 \u0635\u0646\u0641 \u0645\u0646 \u0623\u0635\u0646\u0627\u0641\u0643.": "Carrefour prices cover only these sections. Read {0} pages of the {1} products in their catalogue for them: {2} carried a price, and {3} of them are items of yours.",
+        "\u0623\u0633\u0639\u0627\u0631 \u0643\u0627\u0631\u0641\u0648\u0631 \u0645\u0646 \u0627\u0644\u0623\u0642\u0633\u0627\u0645 \u0627\u0644\u0633\u062A\u0629 \u0627\u0644\u0644\u064A \u0628\u0646\u0642\u0631\u0627\u0647\u0627 \u0628\u0633. \u0627\u062A\u0642\u0631\u0623 {0} \u0635\u0641\u062D\u0629 \u0645\u0646 {1} \u0641\u064A \u0627\u0644\u0623\u0642\u0633\u0627\u0645 \u062F\u064A ({4}\u066A)\u060C \u0645\u0646\u0647\u0627 {2} \u0628\u0633\u0639\u0631 \u0648{3} \u0645\u0634 \u0645\u062A\u0648\u0641\u0631\u060C \u0648{5} \u0635\u0641\u062D\u0629 \u0645\u0627\u062A\u0642\u0631\u0623\u062A\u0634 \u0648\u0645\u0634 \u062F\u0627\u062E\u0644\u0629 \u0641\u064A \u0627\u0644\u0639\u0645\u0648\u062F. \u0648\u0645\u0646 \u0627\u0644\u0644\u064A \u0641\u064A \u0627\u0644\u0639\u0645\u0648\u062F {6} \u0635\u0646\u0641 \u0645\u0646 \u0623\u0635\u0646\u0627\u0641\u0643.": "Carrefour prices cover the six sections we read only. {0} of {1} pages in those sections were read ({4}%), {2} of them with a price and {3} out of stock, {5} pages were not read and are not in the column, and {6} of the items in the column are your own.",
         "\u0623\u0635\u0646\u0627\u0641": "items",
         "\u0623\u0635\u0646\u0627\u0641 \u0625\u062D\u0646\u0627 \u0641\u064A\u0647\u0627 \u0623\u063A\u0644\u0649 \u0645\u0646 \u0623\u0631\u062E\u0635 \u0633\u0644\u0633\u0644\u0629\u060C \u0645\u0631\u062A\u0628\u0629 \u0628\u0627\u0644\u0641\u0631\u0642 \u0645\u0646 \u0627\u0644\u0623\u0643\u0628\u0631 \u0644\u0644\u0623\u0635\u063A\u0631.": "Items where we are dearer than the cheapest chain, ordered from the largest difference down.",
         "\u0623\u0635\u0646\u0627\u0641 \u0627\u062A\u0637\u0627\u0628\u0642\u062A \u0628\u0627\u0644\u0648\u0635\u0641 \u0645\u0634 \u0628\u0627\u0644\u0628\u0627\u0631\u0643\u0648\u062F. \u0646\u0633\u0628\u0629 \u0627\u0644\u062A\u0634\u0627\u0628\u0647 \u0645\u0643\u062A\u0648\u0628\u0629\u060C \u0648\u0623\u064A \u0645\u0637\u0627\u0628\u0642\u0629 \u0645\u0634 \u0628\u0627\u0644\u0628\u0627\u0631\u0643\u0648\u062F \u0645\u0634 \u0632\u064A \u0627\u0644\u0645\u0637\u0627\u0628\u0642\u0629 \u0627\u0644\u0623\u0643\u064A\u062F\u0629.": "Items matched by description rather than barcode. The similarity percentage is written next to each one, and a description match is not as solid as a barcode match.",
@@ -12745,6 +12745,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "\u0623\u0635\u0646\u0627\u0641 \u0645\u0642\u0641\u0648\u0644\u0629 \u0639\u0646\u062F \u0633\u0639\u0648\u062F\u064A (Inactive = -1)": "Items closed at Seoudi (Inactive = -1)",
         "\u0623\u063A\u0644\u0649": "dearer",
         "\u0623\u063A\u0644\u0649 ": "dearer ",
+        "\u0623\u0642\u062F\u0645": "older",
         "\u0623\u0642\u0631\u0628 \u062D\u0627\u062C\u0629 {0} \u0628\u0640 {1}": "closest is {0} at {1}",
         "\u0623\u0642\u0631\u0628 \u0635\u0646\u0641: {0}": "closest item: {0}",
         "\u0623\u0642\u0633\u0627\u0645 \u0631\u062C\u0639\u062A \u0646\u0627\u0642\u0635\u0629: {0}. ": "Sections that came back thin: {0}. ",
@@ -12760,7 +12761,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "\u0625\u0646\u0633\u062A\u0627\u0634\u0628": "InstaShop",
         "\u0625\u064A\u0647 \u0627\u0644\u0644\u064A \u0641\u064A \u0627\u0644\u062C\u0632\u0621 \u062F\u0647 \u0628\u0627\u0644\u0638\u0628\u0637": "What exactly is in this part",
         "\u0627": "a",
-        "\u0627\u062A\u0642\u0631\u0623 {0} \u0645\u0646 {1} \u0635\u0646\u0641 \u0645\u0646 \u0643\u062A\u0627\u0644\u0648\u062C\u0647\u0645. ": "Read: {0} of {1} products in their catalogue. ",
+        "\u0627\u062A\u0642\u0631\u0623 {0} \u0645\u0646 {1} \u0641\u064A \u0627\u0644\u0623\u0642\u0633\u0627\u0645 \u0627\u0644\u0644\u064A \u0628\u0646\u0642\u0631\u0627\u0647\u0627. ": "Read: {0} of {1} in the sections we read. ",
         "\u0627\u062E\u0641\u0650 \u0623\u0635\u0646\u0627\u0641 \u0627\u0644\u0633\u0644\u0629": "hide basket items",
         "\u0627\u0631\u062C\u0639 \u0644\u0644\u0634\u064A\u062A \u0627\u0644\u0623\u0635\u0644\u064A": "back to the original sheet",
         "\u0627\u0631\u0641\u0639 \u0634\u064A\u062A \u0623\u0635\u0646\u0627\u0641\u0643 \u0648\u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0643\u0644\u0647\u0627 \u062A\u062A\u062D\u0633\u0628 \u0639\u0644\u0649 \u062C\u0647\u0627\u0632\u0643\u060C \u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0628\u064A\u0637\u0644\u0639 \u0645\u0646 \u0627\u0644\u0645\u062A\u0635\u0641\u062D. \u0627\u0644\u0623\u0639\u0645\u062F\u0629 \u0627\u0644\u0645\u0637\u0644\u0648\u0628\u0629 \u0645\u0643\u062A\u0648\u0628\u0629 \u062A\u062D\u062A.": "Upload your item sheet and every number is recalculated on your own machine. The file never leaves the browser. The columns it needs are listed below.",
@@ -12946,6 +12947,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "\u0633\u0628\u064A\u0646\u0633": "Spinneys",
         "\u0633\u062C\u0644 \u0627\u0644\u062A\u0634\u063A\u064A\u0644: \u0643\u0644 \u062A\u062D\u062F\u064A\u062B \u0627\u0634\u062A\u063A\u0644 \u0625\u0645\u062A\u0649\u060C \u0648\u0643\u0627\u0645 \u0635\u0646\u0641 \u0627\u062A\u063A\u064A\u0631 \u0633\u0639\u0631\u0647 \u0641\u064A\u0647.": "The run log: when each refresh ran, and how many items changed price in it.",
         "\u0633\u0639\u0631": "price",
+        "\u0633\u0639\u0631 {0} \u0635\u0646\u0641 \u0641\u064A \u0627\u0644\u0639\u0645\u0648\u062F \u0645\u0646 \u0642\u0631\u0627\u0621\u0629 {1}\u060C \u0645\u0634 \u0645\u0646 \u0622\u062E\u0631 \u0642\u0631\u0627\u0621\u0629\u060C \u0648\u0627\u0644\u062A\u0627\u0631\u064A\u062E \u0645\u0643\u062A\u0648\u0628 \u062C\u0646\u0628 \u0627\u0644\u0633\u0639\u0631 \u0641\u064A \u0635\u0641\u0648\u0641\u0647\u0645.": "The price of {0} items in the column comes from the {1} read, not the latest read, and the date is shown next to the price on those rows.",
         "\u0633\u0639\u0631 \u0627\u0644\u0628\u064A\u0639": "sale price",
         "\u0633\u0639\u0631 \u0627\u0644\u062A\u062C\u0632\u0626\u0629": "retail price",
         "\u0633\u0639\u0631 \u0627\u0644\u062E\u0635\u0645": "discount price",
@@ -13027,6 +13029,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "\u0642\u0637\u0639\u0629": "pc",
         "\u0642\u0648\u0627\u0639\u062F \u0627\u0644\u062D\u0633\u0627\u0628 \u0628\u0627\u0644\u062A\u0641\u0635\u064A\u0644: \u0645\u0635\u062F\u0631 \u0643\u0644 \u0633\u0639\u0631\u060C \u0625\u0645\u062A\u0649 \u0627\u0644\u0639\u0631\u0636 \u0628\u064A\u062A\u062D\u0633\u0628\u060C \u0648\u0625\u0632\u0627\u064A \u0627\u0644\u0641\u0631\u0642 \u0628\u064A\u062A\u062D\u0633\u0628.": "The calculation rules in detail: where each price comes from, when an offer counts, and how the difference is worked out.",
         "\u0643\u0627\u0631\u0641\u0648\u0631": "Carrefour",
+        "\u0643\u0627\u0631\u0641\u0648\u0631 \u062F\u0627\u062E\u0644 \u0628\u0623\u0635\u0646\u0627\u0641 \u0627\u062A\u0642\u0631\u0623\u062A \u0645\u0646 \u0645\u0648\u0642\u0639\u0647 \u0648\u0627\u062A\u0637\u0627\u0628\u0642\u062A \u0628\u0627\u0644\u0628\u0627\u0631\u0643\u0648\u062F\u060C \u0648\u0639\u062F\u062F\u0647\u0645 {0} \u0635\u0646\u0641\u060C \u0645\u0646 \u0623\u0635\u0644 {1} \u0641\u064A \u0627\u0644\u0623\u0642\u0633\u0627\u0645 \u0627\u0644\u0633\u062A\u0629 \u0627\u0644\u0644\u064A \u0628\u0646\u0642\u0631\u0627\u0647\u0627\u061B \u0627\u0644\u0644\u064A \u0645\u0634 \u0645\u0648\u062C\u0648\u062F \u0623\u0648 \u062E\u0644\u0635 \u0645\u0646 \u0627\u0644\u0645\u062E\u0632\u0648\u0646 \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629 \u0645\u0634 \u062F\u0627\u062E\u0644.": "Carrefour is in with items read from its site and matched by barcode: {0} items, out of {1} in the six sections we read; anything missing or out of stock today is not in.",
         "\u0643\u0627\u0631\u0641\u0648\u0631 \u0645\u0634 \u062F\u0627\u062E\u0644 \u0641\u064A \u0627\u0644\u0646\u0633\u062E\u0629 \u062F\u064A: \u0643\u062A\u0627\u0644\u0648\u062C\u0647 \u0645\u062D\u062A\u0627\u062C \u0642\u0631\u0627\u0621\u0629 \u062C\u062F\u064A\u062F\u0629 \u0645\u0646 \u0627\u0644\u0623\u0648\u0644\u060C \u0641\u0645\u0641\u064A\u0634 \u0623\u0631\u0642\u0627\u0645 \u0644\u064A\u0647 \u0647\u0646\u0627 \u0644\u062D\u062F \u0645\u0627 \u064A\u062A\u062C\u0645\u0639 \u062A\u0627\u0646\u064A.": "Carrefour is not in this version: its catalogue needs a fresh read from scratch, so it has no numbers here until it is collected again.",
         "\u0643\u0627\u0631\u0641\u0648\u0631: \u0627\u062A\u0642\u0627\u0631\u0646 {0} \u0635\u0646\u0641 \u0645\u0646 \u0643\u062A\u0627\u0644\u0648\u062C\u0647. \u0627\u0644\u0623\u0633\u0645\u0627\u0621 \u0627\u0644\u0644\u064A \u0627\u062A\u0642\u0631\u0623\u062A \u0644\u062D\u062F \u062F\u0644\u0648\u0642\u062A\u064A {1} \u0645\u0646 {2} \u0635\u0646\u0641 ({3})\u060C \u0648\u0627\u0644\u0623\u0633\u0645\u0627\u0621 \u0645\u0634 \u0628\u062A\u063A\u064A\u0651\u0631 \u0623\u064A \u0645\u0642\u0627\u0631\u0646\u0629\u060C \u0641\u0623\u0631\u0642\u0627\u0645 \u0643\u0627\u0631\u0641\u0648\u0631 \u0646\u0647\u0627\u0626\u064A\u0629 \u0632\u064A \u0645\u0627 \u0647\u064A.": "Carrefour: {0} items compared from its catalogue. Names read so far: {1} of {2} items ({3}), and names do not change any comparison, so the Carrefour numbers stand as they are.",
         "\u0643\u0627\u0631\u0641\u0648\u0631: \u0627\u062A\u0642\u0627\u0631\u0646 {0} \u0635\u0646\u0641 \u0645\u0646 \u0643\u062A\u0627\u0644\u0648\u062C\u0647. \u0642\u0631\u0627\u0621\u0629 \u0627\u0644\u0623\u0633\u0645\u0627\u0621 \u062E\u0644\u0635\u062A: {1} \u0627\u0633\u0645 \u0645\u0646 {2} \u0635\u0641\u062D\u0629\u060C \u0648\u0627\u0644\u0628\u0627\u0642\u064A \u0635\u0641\u062D\u0627\u062A \u0645\u0644\u0647\u0627\u0634 \u0627\u0633\u0645 \u0623\u0648 \u0627\u062A\u0631\u0641\u0636\u062A ({3}). \u0627\u0644\u0623\u0633\u0645\u0627\u0621 \u0645\u0634 \u0628\u062A\u063A\u064A\u0651\u0631 \u0623\u064A \u0645\u0642\u0627\u0631\u0646\u0629\u060C \u0641\u0623\u0631\u0642\u0627\u0645 \u0643\u0627\u0631\u0641\u0648\u0631 \u0646\u0647\u0627\u0626\u064A\u0629.": "Carrefour: {0} items compared from its catalogue. Name reading is done: {1} names out of {2} pages; the rest had no name or were rejected ({3}). Names do not change any comparison, so the Carrefour numbers are final.",
@@ -13123,6 +13126,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "\u0646\u0648\u0646": "noon",
         "\u0647": "h",
         "\u0647\u0627\u064A\u0628\u0631 \u0648\u0627\u0646": "Hyper One",
+        "\u0648{0} \u0635\u0646\u0641 \u0641\u064A \u0627\u0644\u0639\u0645\u0648\u062F \u0633\u0639\u0631\u0647\u0645 \u0645\u0646 \u0642\u0631\u0627\u0621\u0629 \u0623\u0642\u062F\u0645 \u0645\u0627\u0644\u0627\u0642\u064A\u0646\u0627\u0634 \u062A\u0627\u0631\u064A\u062E\u0647\u0627\u060C \u0641\u0645\u0643\u062A\u0648\u0628 \u0639\u0644\u064A\u0647\u0645 \xAB\u0623\u0642\u062F\u0645\xBB \u0645\u0634 \u062A\u0627\u0631\u064A\u062E.": '{0} items in the column come from an older read whose date we could not verify, so they are marked "older" instead of a date.',
         "\u0648\u0627\u0644\u0623\u062F\u0648\u0627\u062A \u0648\u0627\u0644\u0623\u062C\u0647\u0632\u0629 {0} \u0635\u0646\u0641 (\u0633\u0639\u0648\u062F\u064A \u0623\u0631\u062E\u0635 \u0641\u064A {1}).": "and household goods {0} items (Seoudi is cheaper on {1}).",
         "\u0648\u0627\u0644\u0623\u062F\u0648\u0627\u062A \u0648\u0627\u0644\u0623\u062C\u0647\u0632\u0629 {0} \u0635\u0646\u0641 \u0628\u0641\u0631\u0648\u0642 \u0623\u0643\u0628\u0631 \u0628\u0627\u0644\u062C\u0646\u064A\u0647.": "and household goods {0} items, with larger gaps in pounds.",
         "\u0648\u0627\u0644\u0640{0} \u0635\u0646\u0641 \u0627\u0644\u0644\u064A \u0641\u064A\u0647\u0645 \u0643\u0644\u0627\u0645 \u0639\u0631\u0636 \u0645\u0646 \u063A\u064A\u0631 \u0643\u0645\u064A\u0629 \u0645\u062A\u0633\u062C\u0644\u0629 \u0627\u062A\u062D\u062C\u0632\u0648\u0627 \u0628\u0631\u0647 \u0627\u0644\u0642\u0633\u0645 \u062F\u0647\u060C \u0645\u0634 \u0627\u062A\u062E\u0645\u0651\u0646\u0648\u0627. \u0648\u0627\u0644\u0645\u0637\u0627\u0628\u0642\u0629 \u0628\u0627\u0644\u0627\u0633\u0645 \u0648\u0627\u0644\u062D\u062C\u0645 \u0644\u0633\u0647 \u0645\u0634 \u0645\u0628\u0646\u064A\u0629 \u0644\u0639\u0631\u0648\u0636 \u0627\u0644\u0633\u0644\u0627\u0633\u0644\u060C \u0641\u0627\u0644\u0635\u0641\u0648\u0641 \u0627\u0644\u0644\u064A \u0645\u0646 \u063A\u064A\u0631 \u0628\u0627\u0631\u0643\u0648\u062F \u0645\u0634\u062A\u0631\u0643 \u0645\u0643\u062A\u0648\u0628 \u0639\u0644\u064A\u0647\u0627 \u0625\u0646\u0647\u0627 \u0645\u0646 \u063A\u064A\u0631 \u062A\u0648\u0623\u0645 \u0628\u062F\u0644 \u0645\u0627 \u062A\u062A\u0642\u0627\u0631\u0646 \u063A\u0644\u0637.": "The {0} items that carry offer wording but no stated quantity are held outside this section, not guessed at. Name-and-size matching is not built yet for chain offers, so rows without a shared barcode say so instead of being compared wrongly.",
@@ -14900,7 +14904,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
             c.label,
             (COF[r[0]] || []).some((o) => o[0] === c.k) ? tr2(" (\u0639\u0631\u0636)") : ""
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { dir: "ltr", className: "pd3-price", children: c.p.toFixed(2) })
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { dir: "ltr", className: "pd3-price", children: c.p.toFixed(2) }),
+          c.k === "carrefour" && CFD_IDX.get(r[0]) ? /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { style: { fontSize: "9px", opacity: 0.65, marginInlineStart: "3px" }, children: CFD_IDX.get(r[0]) === "unknown" ? tr2("\u0623\u0642\u062F\u0645") : new Intl.DateTimeFormat(lang === "ar" ? "ar-EG" : "en-GB", { day: "numeric", month: "numeric" }).format(/* @__PURE__ */ new Date(CFD_IDX.get(r[0]) + "T12:00:00")) }) : null
         ] }, c.k)) }) : "\u2014" }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: best ? /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(import_jsx_runtime27.Fragment, { children: [
           STORES.find((x2) => x2.key === best.k)?.label,
@@ -15601,7 +15606,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     ] });
   }
   function App() {
-    const [lang, setLangState] = (0, import_react30.useState)(() => {
+    const [lang2, setLangState] = (0, import_react30.useState)(() => {
       try {
         const v = window.localStorage.getItem("pd3-lang");
         return v === "en" ? "en" : "ar";
@@ -15609,7 +15614,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         return "ar";
       }
     });
-    setLang(lang);
+    setLang(lang2);
     const pick = (l2) => {
       setLangState(l2);
       try {
@@ -15723,13 +15728,13 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         setUp({ name: null, msg: tr2("\u0627\u0644\u0645\u062A\u0635\u0641\u062D \u0645\u0646\u0639 \u062A\u062C\u0647\u064A\u0632 \u0646\u0627\u0641\u0630\u0629 \u0627\u0644\u062A\u0635\u062F\u064A\u0631. \u062C\u0631\u0628 \u0645\u0646 \u0646\u0633\u062E\u0629 \u0627\u0644\u0623\u0648\u0641\u0644\u0627\u064A\u0646."), error: true });
       }
     };
-    return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(cu, { lang, dir: lang === "ar" ? "rtl" : "ltr", children: [
+    return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(cu, { lang: lang2, dir: lang2 === "ar" ? "rtl" : "ltr", children: [
       /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "pd3-lang", dir: "ltr", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("button", { type: "button", className: lang === "ar" ? "pd3-lang-on" : "", onClick: () => pick("ar"), children: tr2("\u0639\u0631\u0628\u064A") }),
-        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("button", { type: "button", className: lang === "en" ? "pd3-lang-on" : "", onClick: () => pick("en"), children: "English" })
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("button", { type: "button", className: lang2 === "ar" ? "pd3-lang-on" : "", onClick: () => pick("ar"), children: tr2("\u0639\u0631\u0628\u064A") }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("button", { type: "button", className: lang2 === "en" ? "pd3-lang-on" : "", onClick: () => pick("en"), children: "English" })
       ] }),
       OFFLINE && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "pd3-export", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("button", { type: "button", className: "pd3-expbtn", onClick: exportExcel, children: tr2("\u062A\u0635\u062F\u064A\u0631 Excel") }) }),
-      lang === "en" && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "pd3-lang-note", dir: "ltr", children: "The page chrome is in English. Product names, sheet categories and suppliers are shown exactly as they appear in the sheet, so those cells stay in Arabic; chain names are shown as each chain publishes them." }),
+      lang2 === "en" && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "pd3-lang-note", dir: "ltr", children: "The page chrome is in English. Product names, sheet categories and suppliers are shown exactly as they appear in the sheet, so those cells stay in Arabic; chain names are shown as each chain publishes them." }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(
         Fo,
         {
@@ -15743,24 +15748,25 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "\u0623\u0633\u0639\u0627\u0631 {0} \u0645\u0646 {1}\u060C \u0645\u0634 \u0645\u0646 \u062A\u062D\u062F\u064A\u062B \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629. ",
         STORES.find((x2) => x2.key === k3)?.label || k3,
         new Intl.DateTimeFormat(
-          lang === "ar" ? "ar-EG" : "en-GB",
+          lang2 === "ar" ? "ar-EG" : "en-GB",
           { day: "numeric", month: "long", year: "numeric" }
         ).format(/* @__PURE__ */ new Date(ASOF[k3] + "T12:00:00"))
       ) + (k3 === "carrefour" && CFCOV.total > 0 ? trf("\u0627\u062A\u0642\u0631\u0623 {0} \u0645\u0646 {1} \u0635\u0646\u0641 \u0645\u0646 \u0643\u062A\u0627\u0644\u0648\u062C\u0647\u0645. ", nf.format(CFCOV.read), nf.format(CFCOV.total)) : "")).join("") }),
       CFCOV.total > 0 && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "pd3-ex-note", children: trf(
-        "\u0643\u0627\u0631\u0641\u0648\u0631 \u062F\u0627\u062E\u0644 \u0628\u0623\u0635\u0646\u0627\u0641 \u0627\u062A\u0642\u0631\u0623\u062A \u0645\u0646 \u0645\u0648\u0642\u0639\u0647 \u0648\u0627\u062A\u0637\u0627\u0628\u0642\u062A \u0628\u0627\u0644\u0628\u0627\u0631\u0643\u0648\u062F\u060C \u0648\u0639\u062F\u062F\u0647\u0645 {0} \u0635\u0646\u0641\u060C \u0645\u0646 \u0623\u0635\u0644 {1} \u0635\u0646\u0641 \u0641\u064A \u0643\u062A\u0627\u0644\u0648\u062C\u0647\u0645\u061B \u0627\u0644\u0644\u064A \u0645\u0634 \u0645\u0648\u062C\u0648\u062F \u0623\u0648 \u062E\u0644\u0635 \u0645\u0646 \u0627\u0644\u0645\u062E\u0632\u0648\u0646 \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629 \u0645\u0634 \u062F\u0627\u062E\u0644.",
+        "\u0643\u0627\u0631\u0641\u0648\u0631 \u062F\u0627\u062E\u0644 \u0628\u0623\u0635\u0646\u0627\u0641 \u0627\u062A\u0642\u0631\u0623\u062A \u0645\u0646 \u0645\u0648\u0642\u0639\u0647 \u0648\u0627\u062A\u0637\u0627\u0628\u0642\u062A \u0628\u0627\u0644\u0628\u0627\u0631\u0643\u0648\u062F\u060C \u0648\u0639\u062F\u062F\u0647\u0645 {0} \u0635\u0646\u0641\u060C \u0645\u0646 \u0623\u0635\u0644 {1} \u0641\u064A \u0627\u0644\u0623\u0642\u0633\u0627\u0645 \u0627\u0644\u0633\u062A\u0629 \u0627\u0644\u0644\u064A \u0628\u0646\u0642\u0631\u0627\u0647\u0627\u061B \u0627\u0644\u0644\u064A \u0645\u0634 \u0645\u0648\u062C\u0648\u062F \u0623\u0648 \u062E\u0644\u0635 \u0645\u0646 \u0627\u0644\u0645\u062E\u0632\u0648\u0646 \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629 \u0645\u0634 \u062F\u0627\u062E\u0644.",
         nf.format(STATS.chains.carrefour ? STATS.chains.carrefour.matched : 0),
         nf.format(CFCOV.total)
       ) }),
       CFCOV.scoped && CFCOV.total > 0 && /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "pd3-ex-note", children: [
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { children: trf(
-          "\u0623\u0633\u0639\u0627\u0631 \u0643\u0627\u0631\u0641\u0648\u0631 \u0645\u063A\u0637\u064A\u0629 \u0627\u0644\u0623\u0642\u0633\u0627\u0645 \u062F\u064A \u0628\u0633. \u0627\u062A\u0642\u0631\u0623 {0} \u0635\u0641\u062D\u0629 \u0645\u0646 \u0623\u0635\u0644 {1} \u0635\u0646\u0641 \u0641\u064A \u0627\u0644\u0643\u062A\u0627\u0644\u0648\u062C \u0628\u062A\u0627\u0639\u0647\u0645 ({4}\u066A)\u060C \u0645\u0646\u0647\u0627 {2} \u0628\u0633\u0639\u0631\u060C \u0648{3} \u0645\u0646\u0647\u0645 \u0635\u0646\u0641 \u0645\u0646 \u0623\u0635\u0646\u0627\u0641\u0643. {5} \u0635\u0641\u062D\u0629 \u0645\u0627\u062A\u0642\u0631\u0623\u062A\u0634 \u0648\u0645\u0634 \u062F\u0627\u062E\u0644\u0629 \u0641\u064A \u0627\u0644\u0639\u0645\u0648\u062F.",
+          "\u0623\u0633\u0639\u0627\u0631 \u0643\u0627\u0631\u0641\u0648\u0631 \u0645\u0646 \u0627\u0644\u0623\u0642\u0633\u0627\u0645 \u0627\u0644\u0633\u062A\u0629 \u0627\u0644\u0644\u064A \u0628\u0646\u0642\u0631\u0627\u0647\u0627 \u0628\u0633. \u0627\u062A\u0642\u0631\u0623 {0} \u0635\u0641\u062D\u0629 \u0645\u0646 {1} \u0641\u064A \u0627\u0644\u0623\u0642\u0633\u0627\u0645 \u062F\u064A ({4}\u066A)\u060C \u0645\u0646\u0647\u0627 {2} \u0628\u0633\u0639\u0631 \u0648{3} \u0645\u0634 \u0645\u062A\u0648\u0641\u0631\u060C \u0648{5} \u0635\u0641\u062D\u0629 \u0645\u0627\u062A\u0642\u0631\u0623\u062A\u0634 \u0648\u0645\u0634 \u062F\u0627\u062E\u0644\u0629 \u0641\u064A \u0627\u0644\u0639\u0645\u0648\u062F. \u0648\u0645\u0646 \u0627\u0644\u0644\u064A \u0641\u064A \u0627\u0644\u0639\u0645\u0648\u062F {6} \u0635\u0646\u0641 \u0645\u0646 \u0623\u0635\u0646\u0627\u0641\u0643.",
           nf.format(CFCOV.read),
           nf.format(CFCOV.total),
           nf.format(CFCOV.priced || 0),
-          nf.format(CFCOV.matched || 0),
+          nf.format(CFCOV.oos || 0),
           (CFCOV.read / CFCOV.total * 100).toFixed(1),
-          nf.format(CFCOV.total - CFCOV.read)
+          nf.format(CFCOV.total - CFCOV.read),
+          nf.format(CFCOV.matched || 0)
         ) }),
         Object.entries(CFCOV.per_section || {}).map(([sec, v]) => /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { children: trf(
           "{0}: \u0627\u062A\u0642\u0631\u0623 {1} \u0635\u0641\u062D\u0629\u060C {2} \u0628\u0633\u0639\u0631\u060C {3} \u0645\u0634 \u0645\u062A\u0648\u0641\u0631\u060C {4} \u0635\u0646\u0641 \u0645\u0646 \u0623\u0635\u0646\u0627\u0641\u0643.",
@@ -15770,6 +15776,15 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           nf.format(v.oos),
           nf.format(v.matched)
         ) }, sec)),
+        Object.entries(CF_SRC).filter(([d]) => d !== "unknown").map(([d, list]) => /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { children: trf(
+          "\u0633\u0639\u0631 {0} \u0635\u0646\u0641 \u0641\u064A \u0627\u0644\u0639\u0645\u0648\u062F \u0645\u0646 \u0642\u0631\u0627\u0621\u0629 {1}\u060C \u0645\u0634 \u0645\u0646 \u0622\u062E\u0631 \u0642\u0631\u0627\u0621\u0629\u060C \u0648\u0627\u0644\u062A\u0627\u0631\u064A\u062E \u0645\u0643\u062A\u0648\u0628 \u062C\u0646\u0628 \u0627\u0644\u0633\u0639\u0631 \u0641\u064A \u0635\u0641\u0648\u0641\u0647\u0645.",
+          nf.format(list.length),
+          new Intl.DateTimeFormat(lang2 === "ar" ? "ar-EG" : "en-GB", { day: "numeric", month: "long", year: "numeric" }).format(/* @__PURE__ */ new Date(d + "T12:00:00"))
+        ) }, d)),
+        (CF_SRC.unknown || []).length > 0 && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { children: trf(
+          "\u0648{0} \u0635\u0646\u0641 \u0641\u064A \u0627\u0644\u0639\u0645\u0648\u062F \u0633\u0639\u0631\u0647\u0645 \u0645\u0646 \u0642\u0631\u0627\u0621\u0629 \u0623\u0642\u062F\u0645 \u0645\u0627\u0644\u0627\u0642\u064A\u0646\u0627\u0634 \u062A\u0627\u0631\u064A\u062E\u0647\u0627\u060C \u0641\u0645\u0643\u062A\u0648\u0628 \u0639\u0644\u064A\u0647\u0645 \xAB\u0623\u0642\u062F\u0645\xBB \u0645\u0634 \u062A\u0627\u0631\u064A\u062E.",
+          nf.format((CF_SRC.unknown || []).length)
+        ) }),
         CFTHIN.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { children: [
           trf("\u0623\u0642\u0633\u0627\u0645 \u0631\u062C\u0639\u062A \u0646\u0627\u0642\u0635\u0629: {0}. ", CFTHIN.join("\u060C ")),
           tr2("\u0627\u0644\u0623\u0642\u0633\u0627\u0645 \u0627\u0644\u0644\u064A \u0645\u0634 \u0645\u0630\u0643\u0648\u0631\u0629 \u0645\u0634 \u0645\u063A\u0637\u0627\u0629 \u0641\u064A \u0639\u0645\u0648\u062F \u0643\u0627\u0631\u0641\u0648\u0631.")
@@ -16033,7 +16048,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Jo, { children: trf("\u0627\u0644\u0645\u0635\u0627\u062F\u0631: \u0634\u064A\u062A \u0623\u0635\u0646\u0627\u0641 \u0633\u0639\u0648\u062F\u064A ({0} \u0635\u0646\u0641 \u0628\u0628\u0627\u0631\u0643\u0648\u062F) \u0648\u0634\u064A\u062A \u0627\u0644\u0623\u0644\u064A\u0627\u0633\u060C \u0648\u0645\u0648\u0642\u0639 \u0633\u0639\u0648\u062F\u064A \u0627\u0644\u0631\u0633\u0645\u064A\u060C \u0648\u0645\u0648\u0627\u0642\u0639 \u0633\u0628\u064A\u0646\u0633 \u0648\u0643\u0627\u0631\u0641\u0648\u0631 \u0648\u0647\u0627\u064A\u0628\u0631 \u0648\u0627\u0646 \u0648\u062C\u0648\u0631\u0645\u064A\u0647 \u0648\u0646\u062C\u0645\u0629 \u0647\u0644\u064A\u0648\u0628\u0648\u0644\u064A\u0633 \u0648\u0645\u062D\u0645\u0648\u062F \u0627\u0644\u0641\u0627\u0631. \u0627\u0644\u0635\u0641\u062D\u0629 \u0628\u062A\u062A\u062D\u062F\u062B \u0644\u0648\u062D\u062F\u0647\u0627 {1}\u060C \u0648\u0622\u062E\u0631 \u062A\u062D\u062F\u064A\u062B {2}.", nf.format(STATS.sheet), schedVal("next"), STATS.updated) })
     ] });
   }
-  var import_react30, import_jsx_runtime27, DATA, STORES, KEYS, CI, SI, ASOF, BUILT, ASOF_SPAN, STALE_CHAINS, CFCOV, CFTHIN, SHARETRY, NAMES, CATS, PO, CLOSED, CLOSEDMETA, ALIASROWS, ALIASSTATS, UNCONFROWS, UNCONFSTATS, SHAHD, SHAHDROWS, TEMRY, TEMRYROWS, NOTCOMPARED, COF, DEFAULT_ITEMS, STATS, CM, CMGEN, SOCHG, LOG, CHAINS, CATSUM, BASKET, IDEAS, REVIEW, NEWS, OFFERS, OFMAP, HAS_OFFERS, WDEAL, LROWS, LMETA, MT_LABEL_RAW, MT_LABEL, MANS, MANS_ASOF, KAWAS, OFFSEC, norm, median, unesc, stripTags, colIndex, AR, toNum, cleanCode, FIELDS, STOPW, NAME_IDX, BASIS_RAW, basisLabel, CLOSEDGZ, CO;
+  var import_react30, import_jsx_runtime27, DATA, STORES, KEYS, CI, SI, ASOF, BUILT, ASOF_SPAN, STALE_CHAINS, CFCOV, CF_SRC, CFD_IDX, CFTHIN, SHARETRY, NAMES, CATS, PO, CLOSED, CLOSEDMETA, ALIASROWS, ALIASSTATS, UNCONFROWS, UNCONFSTATS, SHAHD, SHAHDROWS, TEMRY, TEMRYROWS, NOTCOMPARED, COF, DEFAULT_ITEMS, STATS, CM, CMGEN, SOCHG, LOG, CHAINS, CATSUM, BASKET, IDEAS, REVIEW, NEWS, OFFERS, OFMAP, HAS_OFFERS, WDEAL, LROWS, LMETA, MT_LABEL_RAW, MT_LABEL, MANS, MANS_ASOF, KAWAS, OFFSEC, norm, median, unesc, stripTags, colIndex, AR, toNum, cleanCode, FIELDS, STOPW, NAME_IDX, BASIS_RAW, basisLabel, CLOSEDGZ, CO;
   var init_App = __esm({
     "src/App.tsx"() {
       import_react30 = __toESM(require_react());
@@ -16077,6 +16092,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       })();
       STALE_CHAINS = KEYS.filter((k3) => ASOF[k3] && BUILT && ASOF[k3] < BUILT);
       CFCOV = DATA.cfcov || { read: 0, total: 0 };
+      CF_SRC = CFCOV.srcdates || {};
+      CFD_IDX = /* @__PURE__ */ new Map();
+      for (const [d, list] of Object.entries(CF_SRC)) for (const c of list) CFD_IDX.set(c, d);
       CFTHIN = Object.entries(CFCOV.per_section || {}).filter(([, v]) => v && v.total > 0 && v.pages_read < v.total * 0.8).map(([k3]) => k3);
       SHARETRY = DATA.shahd_retry || { n: 0 };
       NAMES = DATA.names.split("\n");
@@ -16186,7 +16204,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   init_kit();
 
   // src/payloadname.ts
-  var PAYLOAD_NAME = "p-58401e5836.zip";
+  var PAYLOAD_NAME = "p-560b91eaa9.zip";
 
   // src/main.tsx
   var import_jsx_runtime28 = __toESM(require_jsx_runtime());
