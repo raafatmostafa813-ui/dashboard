@@ -13133,6 +13133,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "\u0648\u062F\u0647 \u0627\u0644\u0641\u0631\u0642 \u0628\u064A\u0646 \u0633\u0639\u0631 \u0627\u0644\u0634\u064A\u062A \u0627\u0644\u0642\u062F\u064A\u0645 \u0648\u0633\u0639\u0631 \u0645\u0648\u0642\u0639 \u0633\u0639\u0648\u062F\u064A (\u0627\u0644\u0645\u0639\u062A\u0645\u062F \u0645\u0646 \u062F\u0644\u0648\u0642\u062A\u064A):": "And this is the difference between the old sheet price and the Seoudi site price (the one used from now on):",
         "\u0648\u0633\u0639\u0648\u062F\u064A \u0623\u0631\u062E\u0635 \u0641\u064A {0} \u0645\u0646\u0647\u0645 \u0628\u0639\u062F \u0627\u0644\u0639\u0631\u0636. \u0645\u062A\u0648\u0633\u0637 \u0627\u0644\u062E\u0635\u0645 {1}.": "and Seoudi is cheaper on {0} of them after the offer. Average discount {1}.",
         "\u0648\u0635\u0641": "description",
+        "\u0648\u0641\u064A {0} \u0635\u0646\u0641 \u0645\u0634 \u062F\u0627\u062E\u0644\u064A\u0646 \u0627\u0644\u0645\u0642\u0627\u0631\u0646\u0629: \u0627\u0644\u0627\u0633\u0645 \u0648\u0627\u0644\u062D\u062C\u0645 \u0645\u062A\u0637\u0627\u0628\u0642\u064A\u0646\u060C \u0644\u0643\u0646 \u0633\u0639\u0631 \u0627\u0644\u0645\u062D\u0644\u0627\u0648\u0649 \u0639\u0644\u064A\u0647\u0645 \u0623\u0643\u062A\u0631 \u0645\u0646 \u0627\u0644\u0636\u0639\u0641 \u0623\u0648 \u0623\u0642\u0644 \u0645\u0646 \u0627\u0644\u0646\u0635\u060C \u0648\u062F\u0647 \u0645\u0639\u0646\u0627\u0647 \u0639\u0628\u0648\u0629 \u0623\u0648 \u0643\u0631\u062A\u0648\u0646\u0629 \u0645\u0634 \u0639\u0628\u0648\u0629 \u0648\u0627\u062D\u062F\u0629\u060C \u0641\u0645\u0634 \u0628\u0646\u0639\u0631\u0636\u0647 \u0643\u0641\u0631\u0642 \u0633\u0639\u0631.": "{0} items are left out of this comparison: the name and size match, but Al-Mahalawy's price is more than double or less than half, which means a case or a multipack rather than one unit, so it is not shown as a price gap.",
         "\u064A": "y",
         "\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669": "0123456789",
         "\u0661": "1",
@@ -15407,6 +15408,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         " ",
         trf("\u0622\u062E\u0631 \u0628\u0646\u0627\u0621 \u0644\u0644\u0642\u0633\u0645: {0}. \u0643\u062A\u0627\u0644\u0648\u062C \u0627\u0644\u0645\u062D\u0644\u0627\u0648\u0649 \u0628\u062A\u0627\u0631\u064A\u062E {1}\u060C \u0648\u0642\u062A\u064A\u0644\u0648 \u0628\u062A\u0627\u0631\u064A\u062E {2}.", String(m.built || "\u2014"), String(m.mahalawy_asof || "\u2014"), String(m.katilo_asof || "\u2014"))
       ] }),
+      Number(m.cmp_dropped_pack || 0) > 0 && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(qo, { children: trf("\u0648\u0641\u064A {0} \u0635\u0646\u0641 \u0645\u0634 \u062F\u0627\u062E\u0644\u064A\u0646 \u0627\u0644\u0645\u0642\u0627\u0631\u0646\u0629: \u0627\u0644\u0627\u0633\u0645 \u0648\u0627\u0644\u062D\u062C\u0645 \u0645\u062A\u0637\u0627\u0628\u0642\u064A\u0646\u060C \u0644\u0643\u0646 \u0633\u0639\u0631 \u0627\u0644\u0645\u062D\u0644\u0627\u0648\u0649 \u0639\u0644\u064A\u0647\u0645 \u0623\u0643\u062A\u0631 \u0645\u0646 \u0627\u0644\u0636\u0639\u0641 \u0623\u0648 \u0623\u0642\u0644 \u0645\u0646 \u0627\u0644\u0646\u0635\u060C \u0648\u062F\u0647 \u0645\u0639\u0646\u0627\u0647 \u0639\u0628\u0648\u0629 \u0623\u0648 \u0643\u0631\u062A\u0648\u0646\u0629 \u0645\u0634 \u0639\u0628\u0648\u0629 \u0648\u0627\u062D\u062F\u0629\u060C \u0641\u0645\u0634 \u0628\u0646\u0639\u0631\u0636\u0647 \u0643\u0641\u0631\u0642 \u0633\u0639\u0631.", nf.format(Number(m.cmp_dropped_pack || 0))) }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "pd3-tabs", children: tabs.map((t) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(
         "button",
         {
@@ -16204,7 +16206,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   init_kit();
 
   // src/payloadname.ts
-  var PAYLOAD_NAME = "p-78cedb4d80.zip";
+  var PAYLOAD_NAME = "p-9b79a83b7b.zip";
 
   // src/main.tsx
   var import_jsx_runtime28 = __toESM(require_jsx_runtime());
