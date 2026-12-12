@@ -12828,6 +12828,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "\u0627\u0644\u0633\u0639\u0631": "Price",
         "\u0627\u0644\u0633\u0639\u0631 \u0627\u0644\u0623\u0633\u0627\u0633\u064A": "Regular price",
         "\u0627\u0644\u0633\u0639\u0631 \u0627\u0644\u0623\u0633\u0627\u0633\u064A ": "base price ",
+        "\u0627\u0644\u0633\u0639\u0631 \u0628\u064A\u0641\u0631\u0642 \u0623\u0643\u062A\u0631 \u0645\u0646 \u0627\u0644\u0636\u0639\u0641\u060C \u064A\u0639\u0646\u064A \u0639\u0628\u0648\u0629 \u0623\u0648 \u0643\u0631\u062A\u0648\u0646\u0629 \u0645\u0634 \u0639\u0628\u0648\u0629 \u0648\u0627\u062D\u062F\u0629": "The price is more than double apart, which means a case or a multipack rather than one unit",
         "\u0627\u0644\u0633\u0644\u0627\u0633\u0644": "chains",
         "\u0627\u0644\u0633\u0644\u0627\u0633\u0644 (\u0633\u0639\u0631 \u0627\u0644\u0643\u064A\u0644\u0648)": "chains (price per kg)",
         "\u0627\u0644\u0633\u0644\u0627\u0633\u0644 \u0627\u0644\u0642\u0631\u064A\u0628\u0629 \u0645\u0646 \u0623\u0633\u0639\u0627\u0631\u0646\u0627": "The chains closest to our prices",
@@ -12993,6 +12994,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "\u0635\u0641\u062D\u0629 \u0628\u0645\u062D\u062F\u0648\u062F\u064A\u0629 \u0627\u0644\u0637\u0644\u0628\u0627\u062A": "pages cut off by rate limits",
         "\u0637\u0631\u064A\u0642\u0629 \u0627\u0644\u062D\u0633\u0627\u0628": "How the numbers are calculated",
         "\u0637\u0644\u0628\u0627\u062A": "Talabat",
+        "\u0639\u0628\u0648\u0629 \u0645\u062E\u062A\u0644\u0641\u0629": "different pack",
         "\u0639\u0631\u0628\u064A": "\u0639\u0631\u0628\u064A",
         "\u0639\u0631\u0636": "offer",
         "\u0639\u0631\u0636 \u0627\u0644\u0645\u0632\u064A\u062F ({0} \u0641\u0627\u0636\u0644)": "Show more ({0} left)",
@@ -15441,8 +15443,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
             /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { dir: "ltr", className: "pd3-sub", children: r.ean })
           ] }),
           /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { dir: "ltr", children: r.kat.toFixed(2) }) }),
-          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: r.mah != null ? /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { dir: "ltr", children: r.mah.toFixed(2) }) : /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "pd3-gap", children: tr2("\u0645\u0641\u064A\u0634 \u0646\u0641\u0633 \u0627\u0644\u062D\u062C\u0645") }) }),
-          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: r.mah != null ? /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: r.mah < r.kat ? "pd3-win" : "pd3-lose", children: r.mah < r.kat ? trf("\u0627\u0644\u0645\u062D\u0644\u0627\u0648\u0649 \u0623\u0631\u062E\u0635 \u0628\u0640 {0}", (r.kat - r.mah).toFixed(2)) : trf("\u0642\u062A\u064A\u0644\u0648 \u0623\u0631\u062E\u0635 \u0628\u0640 {0}", (r.mah - r.kat).toFixed(2)) }) : /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "pd3-gap", children: r.mah_alt ? trf("\u0623\u0642\u0631\u0628 \u062D\u0627\u062C\u0629 {0} \u0628\u0640 {1}", String(r.mah_alt), Number(r.mah_alt_price || 0).toFixed(2)) : tr2("\u0645\u0627\u0644\u0647\u0627\u0634 \u0645\u0642\u0627\u0628\u0644") }) })
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: r.mah != null ? /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { dir: "ltr", children: r.mah.toFixed(2) }) : /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "pd3-gap", children: r.mah_pack ? tr2("\u0639\u0628\u0648\u0629 \u0645\u062E\u062A\u0644\u0641\u0629") : tr2("\u0645\u0641\u064A\u0634 \u0646\u0641\u0633 \u0627\u0644\u062D\u062C\u0645") }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: r.mah != null ? /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: r.mah < r.kat ? "pd3-win" : "pd3-lose", children: r.mah < r.kat ? trf("\u0627\u0644\u0645\u062D\u0644\u0627\u0648\u0649 \u0623\u0631\u062E\u0635 \u0628\u0640 {0}", (r.kat - r.mah).toFixed(2)) : trf("\u0642\u062A\u064A\u0644\u0648 \u0623\u0631\u062E\u0635 \u0628\u0640 {0}", (r.mah - r.kat).toFixed(2)) }) : /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "pd3-gap", children: r.mah_pack ? tr2("\u0627\u0644\u0633\u0639\u0631 \u0628\u064A\u0641\u0631\u0642 \u0623\u0643\u062A\u0631 \u0645\u0646 \u0627\u0644\u0636\u0639\u0641\u060C \u064A\u0639\u0646\u064A \u0639\u0628\u0648\u0629 \u0623\u0648 \u0643\u0631\u062A\u0648\u0646\u0629 \u0645\u0634 \u0639\u0628\u0648\u0629 \u0648\u0627\u062D\u062F\u0629") : r.mah_alt ? trf("\u0623\u0642\u0631\u0628 \u062D\u0627\u062C\u0629 {0} \u0628\u0640 {1}", String(r.mah_alt), Number(r.mah_alt_price || 0).toFixed(2)) : tr2("\u0645\u0627\u0644\u0647\u0627\u0634 \u0645\u0642\u0627\u0628\u0644") }) })
         ] }, r.ean || r.n))
       ] }),
       tab === "cmp" && /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(import_jsx_runtime27.Fragment, { children: [
@@ -16206,7 +16208,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   init_kit();
 
   // src/payloadname.ts
-  var PAYLOAD_NAME = "p-9b79a83b7b.zip";
+  var PAYLOAD_NAME = "p-6ecbadfecb.zip";
 
   // src/main.tsx
   var import_jsx_runtime28 = __toESM(require_jsx_runtime());
